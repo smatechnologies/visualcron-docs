@@ -91,3 +91,11 @@ The test reports that it was successful.
 - _Authenticate_ runs on the computer where the Client runs. The browser opens there, and the Client listens for the sign-in result on the port of _Redirect Url_, so that port must be free on that computer
 - After the sign-in, the Connection stores the refresh token encrypted, and the Server uses it at run time
 - When Microsoft no longer accepts the refresh token, the Server marks the Connection as expired, and the Client shows the message "Connection session expired". Open the Connection and click _Authenticate_ again
+
+### Troubleshooting
+
+#### OneDrive token refresh failed
+
+Browsing folders in Connection Explorer reports a failed token refresh in the form `OneDrive token refresh failed: <error> - <error_description>`. The `<error>` and `<error_description>` text comes from Microsoft, so the wording varies. For example, `invalid_grant` means Microsoft no longer accepts the saved refresh token. To fix it, open the Connection, go to ***Connection settings*** -> ***Main settings***, click _Authenticate_, sign in again, and click _OK_ to save.
+
+If Microsoft sends no error details, the message ends with the reply from Microsoft instead. If the Server cannot reach Microsoft at all, the message reads `OneDrive token refresh failed: network error (<status>)`. In that case, check that the computer running the Server can reach Microsoft.

@@ -97,3 +97,16 @@ The test reports that it was successful.
 - _Authenticate_ runs on the computer where the Client runs. The browser opens there, and the Client listens for the sign-in result on the port of _Redirect URI_, so that port must be free on that computer
 - At run time, the Server refreshes the sign-in and stores the new refresh token in the Connection
 - Box no longer accepts a refresh token that has not been used for 60 days. The Server then marks the Connection as expired, and the Client shows the message "Connection session expired". Open the Connection and click _Authenticate_ again
+- When Box rejects the refresh token while the Server connects, the Server also marks the Connection as expired. The saved refresh token is kept. Cloud Tasks that use the Connection then stop until you click _Authenticate_ again
+
+### Troubleshooting
+
+#### Connection has expired, please re-authenticate
+
+A Cloud Task that uses the Box Connection, or _Test_ on the Connection, stops with this message when the Connection is marked as expired or has no refresh token to use. To fix it, open the Connection, go to ***Connection settings*** -> ***Main settings***, click _Authenticate_, sign in again, and click _OK_ to save.
+
+#### Box token refresh failed
+
+Browsing folders in Connection Explorer reports a failed token refresh in the form `Box token refresh failed: <error> - <error_description>`. The `<error>` and `<error_description>` text comes from Box, so the wording varies. For example, `invalid_grant` means Box no longer accepts the saved refresh token. To fix it, open the Connection, go to ***Connection settings*** -> ***Main settings***, click _Authenticate_, sign in again, and click _OK_ to save.
+
+If Box sends no error details, the message ends with the reply from Box instead. If the Server cannot reach Box at all, the message reads `Box token refresh failed: network error (<status>)`. In that case, check that the computer running the Server can reach Box.

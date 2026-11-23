@@ -115,3 +115,9 @@ The redirect URI is not registered on the Dropbox app. Add the exact value of _R
 #### Token is empty, please check your connection details. Wrong redirect url?
 
 The sign-in did not return a token. Check _App Key_, _App Secret_ and _Redirect Url_, and check that no other program uses the port of _Redirect Url_ on the Client computer.
+
+#### Dropbox token refresh failed
+
+Browsing folders in Connection Explorer reports a failed token refresh in the form `Dropbox token refresh failed: <error> - <error_description>`. The `<error>` and `<error_description>` text comes from Dropbox, so the wording varies. For example, `invalid_grant` means Dropbox no longer accepts the saved refresh token. To fix it, open the Connection, go to ***Connection settings*** -> ***Main settings***, click _Authenticate_, sign in again, and click _OK_ to save.
+
+If Dropbox sends no error details, the message ends with the reply from Dropbox instead. If the Server cannot reach Dropbox at all, the message reads `Dropbox token refresh failed: network error (<status>)`. In that case, check that the computer running the Server can reach Dropbox.

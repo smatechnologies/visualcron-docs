@@ -5,6 +5,20 @@ hide_title: 'true'
 
 ## Change Log
 
+### Unreleased
+
+#### Notes
+
+:memo: Client: Box Authenticate now shows the error from Box when Box returns an error other than invalid_grant, instead of silently keeping the old token. (VCPCM-3807)
+
+:memo: Server: When Box rejects the refresh token while the Server connects, the Connection is now marked as expired and keeps its saved token. Cloud Tasks that use it stop with "Connection has expired, please re-authenticate." until you click Authenticate again. (VCPCM-3807)
+
+:memo: Server: Connection Explorer errors, including ordinary listing failures, are now written to the server log. (VCPCM-3807)
+
+#### Bug Fixes
+
+:white_check_mark: Client/Server: Connection Explorer Shows the Real Error for Cloud Storage Connections and a Failed Box Token Refresh No Longer Erases the Saved Token (VCPCM-3807)
+
 ### 13.5.1 [2026-11-08]
 
 #### Notes
