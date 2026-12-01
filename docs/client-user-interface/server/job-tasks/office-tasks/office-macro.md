@@ -108,9 +108,9 @@ Set objExcel = Nothing
 ```
 
 2. The Execute Task, with the full path of Excel.exe as the command and the full path of the workbook, with the module and macro name, as the argument, for example `'C:\Data\Sales.xlsm'!SalesModule.SalesTotal`. You might need to set a Credential in the Task.
-3. The Execute Task in foreground mode: the same settings as in 2, without the Credential, and with the execution context on the ***Main settings*** tab set like this (see [Task - Execution context](../../task-main-settings-execution-context)):
+3. The Execute Task in foreground mode: the same settings as in 2, without the Credential, and with the execution context set to foreground execution. On the ***Main settings*** tab, click _Change_ under _Execution context_ to open the _Execution context_ window. Then select _Foreground execution_, select _Execute on specified desktop session_ with the session to use, and select _Logon/Unlock using Credential_ with a Credential (see [Task - Execution context](../../task-main-settings-execution-context)):
 
-![Execution context window set to foreground execution on a specified desktop session, with logon using a Credential](../../../../../static/img/macroexecutioncontext.png)
+![Office macro Task, Main settings tab with the Change button and the Execution context window](../../../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Tasks/Office%20Tasks/Macro%20Execution%20Context.png)
 
 **System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.Runtime.InteropServices.COMException (0x800A03EC): Microsoft Excel cannot access the file 'C:\your file.xlsm'.**
 

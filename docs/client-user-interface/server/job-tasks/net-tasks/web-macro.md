@@ -202,7 +202,7 @@ The Task handles several tabs. A tab opens automatically when a popup opens a ne
 
 You can right-click anywhere in the browser. Some items depend on the element you right-click, such as _Add Download action_ and _Add Extract Data action_.
 
-![Web recorder right-click menu with the items that add actions](../../../../../static/img/tasknetwebmacro.png)
+![Web recorder right-click menu with the items that add actions](../../../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Tasks/Net%20Tasks/WebMacro_RightClick_Menu.png)
 
 ### Troubleshooting
 

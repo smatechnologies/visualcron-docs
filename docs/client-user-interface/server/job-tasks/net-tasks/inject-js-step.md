@@ -7,7 +7,7 @@ hide_title: 'true'
 
 The Inject JS action of the [Task Net - Web Macro](web-macro) runs JavaScript code on the current page. The action window is titled _Action - Inject JS_.
 
-![Inject JS action window with the script field](../../../../../static/img/stepinjectjs.png)
+![Web recorder window with the Action - Inject JS window and the script field](../../../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Tasks/Net%20Tasks/WebMacro_Action_InjectJS.png)
 
 ### Inject JS tab
 

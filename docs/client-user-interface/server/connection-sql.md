@@ -21,7 +21,7 @@ Every mode ends with the *Connection Step 2* page, where you edit and test the c
 
 #### Connection Step 1
 
-![Connection guide step 1 with Storage type, Database type and Data provider](../../../static/img/connectionsqlguide1.png)
+![Connection guide step 1 with Storage type, Database type, Data provider and the allowed SSL/TLS versions](../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Global%20Objects/Global%20-%20Connections/SQL/SQL2.png)
 
 A new Connection starts with *Storage type* "Database", *Database type* "SQL Server" and *Data provider* "Native".
 
@@ -47,7 +47,7 @@ Click *Next >>*.
 
 #### Connection Step 2
 
-![Connection Step 2 with the connection type, the connection string grid and Test connection](../../../static/img/connectionsqlguide2.png)
+![Connection Step 2 with the connection type, the connection string grid and Test connection](../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Global%20Objects/Global%20-%20Connections/SQL/SQL3.png)
 
 To edit and test the connection string, complete the following steps:
 
@@ -67,6 +67,8 @@ To return the grid to the parameters and sample values of the preset, click the 
 
 *Test connection* opens the *Test database Connection* window. Select a Credential if the connection string uses Windows authentication, then click *Test connection*. The test opens and closes a connection to the database from the Server, not from the Client computer. With a Credential selected, the test runs as the Windows user of that Credential. Without one, it runs as the account that runs the VisualCron Server, which is LocalSystem by default.
 
+![Test database Connection window with the Credentials list and the Test connection button](../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Global%20Objects/Global%20-%20Connections/SQL/SQL4.png)
+
 :::tip
 
 For a trusted (Windows authentication) connection, select the same Credential in the Task that you used for the test. See [Global - Credentials](global-credentials).
@@ -77,7 +79,7 @@ For "Oracle" with the "Native" provider, the connection string must not contain 
 
 #### Save
 
-![Save page with the Connection name and Convert data types](../../../static/img/connectionsqlguide3.png)
+![Save page with the Connection name, Group and Convert data types](../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Global%20Objects/Global%20-%20Connections/SQL/SQL5.png)
 
 To save the Connection, complete the following steps:
 
@@ -97,15 +99,13 @@ The wizard saves the Connection and closes.
 
 #### Select data source
 
-![Select data source page with the USER DSN, SYSTEM DSN and FILE DSN nodes](../../../static/img/connectionsqlwizard2step1.png)
-
-![Select data source page in an older Client version](../../../static/img/clip333444084.gif)
+![Select data source page with the USER DSN, SYSTEM DSN and FILE DSN nodes, and a data source selected under SYSTEM DSN](../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Global%20Objects/Global%20-%20Connections/SQL/SQL_datasource_select.png)
 
 The *Select data source* page has the nodes *USER DSN*, *SYSTEM DSN* and *FILE DSN*. The *SYSTEM DSN* and *FILE DSN* entries are read from the Server computer, where the Tasks run. The *USER DSN* node shows no entries. Select a data source, then click *Next*.
 
 #### Connection Step 2
 
-![Connection Step 2 for a data source in an older Client version](../../../static/img/clip333444085.gif)
+![Connection Step 2 for a data source, with the DSN, Uid and Pwd parameters in the connection string grid](../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Global%20Objects/Global%20-%20Connections/SQL/SQL_datasource_step2.png)
 
 The grid holds the parameters for an ODBC data source, with "DSN" set to the data source that you selected. Add the user name, the password or other parameters that the data source needs, test the connection, and click *Next >>*, as in [Connection Step 2](#connection-step-2). Then name and save the Connection as in [Save](#save).
 
@@ -113,13 +113,13 @@ The grid holds the parameters for an ODBC data source, with "DSN" set to the dat
 
 #### Connection Step 1
 
-![Connection Step 1 with a connection string entered](../../../static/img/connectionsqlwizard3step1.png)
+![Connection Step 1 with the Connection String field](../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Global%20Objects/Global%20-%20Connections/SQL/SQLConnection_type3_Step1.png)
 
 Enter the connection string in *Connection String*, then click *Next >>*.
 
 #### Connection Step 2
 
-![Connection Step 2 with the Data provider list and the connection string grid](../../../static/img/connectionsqlwizard3step2.png)
+![Connection Step 2 for a connection string, with the connection string grid and Test connection](../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Global%20Objects/Global%20-%20Connections/SQL/existing1.png)
 
 In *Data provider*, select the provider that the connection string is for: "ODBC", "OLEDB", "MSSQL Native", "MySQL Native" or "Oracle Native". The default is "ODBC". The grid shows the parameters of the connection string. Edit and test them as in [Connection Step 2](#connection-step-2), then click *Next >>*.
 
@@ -129,7 +129,7 @@ For "Oracle Native", these connection string parameters are available:
 
 #### Save
 
-![Save page for a Connection created from a connection string](../../../static/img/connectionsqlwizard3step3.png)
+![Save page for a Connection created from a connection string](../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Global%20Objects/Global%20-%20Connections/SQL/existing2.png)
 
 Name and save the Connection as in [Save](#save), including *Convert data types*.
 

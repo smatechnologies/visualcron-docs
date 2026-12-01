@@ -23,7 +23,7 @@ The ***SAP - R/3 Job execute*** tab has three sub tabs: ***Main settings***, ***
 
 ### Steps tab
 
-![Steps tab of the SAP - R/3 Job execute Task, with a list of job steps and the Add, Edit and Delete buttons](../../../../../static/img/tasksapr3jobexecutesteps.png)
+![Steps tab of the SAP - R/3 Job execute Task, with a list of job steps and the Add, Edit and Delete buttons](../../../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Tasks/SAP%20Tasks/Execution%20Steps.png)
 
 The work unit of the SAP background processing system is the background job, and each job has one or more job steps. Several programs needed to complete one piece of work can run as steps of a single job.
 
@@ -56,7 +56,7 @@ The SAP background processing system separates external commands, for normal use
 
 ### Log tab
 
-![Log tab of the SAP - R/3 Job execute Task, with the job selection and the log list](../../../../../static/img/tasksapr3jobexecutelog.png)
+![Log tab of the SAP - R/3 Job execute Task, with the job selection and the log list](../../../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Tasks/SAP%20Tasks/SAP_R3_Log.png)
 
 - _Job_: a job that has run. Click the refresh button to update the list
 - _Show log_: shows the log entries of the selected job, with their date and text

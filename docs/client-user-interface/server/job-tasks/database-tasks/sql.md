@@ -45,7 +45,7 @@ With a native Microsoft SQL Server Connection and _Add info messages to output_ 
 - _Name of Stored Procedure_: The stored procedure to run. Click the icon next to the list to load the stored procedures of the database
 - _Parameters_: The parameters of the stored procedure, with their _Name_, _Data type_, _Direction_ and _Value_. Click _Refresh parameters_ to load them from the database. Use _Add_, _Edit_ and _Delete_ to change the list
 
-![Parameter window with the Name, Value, Use null value, Validate value, Data type, Parameter direction and Size fields](../../../../../static/img/taskdatabasesqlparameter.png)
+![Parameter window with the Name, Value, Use null value, Validate value, Data type, Parameter direction and Size fields](../../../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Tasks/Database%20Tasks/SQL%20Parameter%20Settings.png)
 
 In the parameter window:
 

@@ -27,7 +27,7 @@ The Task has no Credential: it runs as the account of the VisualCron Server serv
 
 - _Registry key_: the full path of the key, starting with the full name of the root key, for example `HKEY_LOCAL_MACHINE\SOFTWARE\MyCompany`. Short forms such as `HKLM` are not recognized. Click the browse button to select a key in the _Registry Viewer_ window
 
-  ![Registry Viewer window, with the registry keys in the left pane and the values of the selected key in the right pane](../../../../../static/img/tasksystemregistrybrowse.png)
+  ![Registry tab with the browse button and the Registry Viewer window, with the registry keys in the left pane and the values of the selected key in the right pane](../../../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Tasks/System%20Tasks/regedit.png)
 
   The _Registry Viewer_ shows the registry of the computer that the Client runs on. When that is not the VisualCron Server computer, check that the key exists on the Server computer.
 

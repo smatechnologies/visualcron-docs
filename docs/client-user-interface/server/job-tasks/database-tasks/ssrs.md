@@ -19,9 +19,9 @@ The report file is written with the name that _File mask_ gives. An existing fil
 ![SSRS tab, Main settings sub tab, with the Connection, Folder path, Report and Service type settings](../../../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Tasks/Database%20Tasks/SSRS.png)
 
 - _Connection_: The SSRS Connection, which holds the user name, password, host name and proxy of the report server; see [Connection - SSRS](../../connection-ssrs) and [Global - Connections](../../global-connections)
-- _Use default folder (hostname/reportserver/)_: When selected, the default, the virtual directory "reportserver" of the report server is used. Clear it to enter another virtual directory name in the field below. The name is set in the _Reporting Services Configuration Manager_ under _Virtual Directory_:
+- _Use default folder (hostname/reportserver/)_: When selected, the default, the virtual directory "reportserver" of the report server is used. Clear it to enter another virtual directory name in the field below. The name is set in the _Report Server Configuration Manager_, on the _Web Service URL_ page under _Virtual Directory_:
 
-![Reporting Services Configuration Manager with the Virtual Directory field](../../../../../static/img/ssrs.png)
+![Report Server Configuration Manager, Web Service URL page with the Virtual Directory field](../../../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Tasks/Database%20Tasks/RSCM.png)
 
 - _Report_: The path of the report on the report server. Click the icon next to the list to load the paths of all reports
 - _Is SharePoint report_: Select it when the report is a SharePoint report

@@ -7,7 +7,7 @@ hide_title: 'true'
 
 The Screenshot action of the [Task Net - Web Macro](web-macro) takes a screenshot of the browser and saves it to a file. The action window is titled _Action - Screenshot_.
 
-![Screenshot action window with the save settings](../../../../../static/img/screenshotstep.png)
+![Web recorder window with the Action - Screenshot window and the save settings](../../../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Tasks/Net%20Tasks/WebMacro_Action_Screenshot.png)
 
 ### Screenshot tab
 

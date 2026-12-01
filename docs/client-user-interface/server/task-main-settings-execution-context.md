@@ -43,11 +43,11 @@ With foreground execution, the process is started by the VisualCron Tray Client 
  
 If a specified Tray Client session is logged in, the VisualCron Server sends a command to the Tray Client. The Tray Client then executes and reports back to the Service which in turn reports back to all connected VisualCron clients.
  
-In the Execution context window (which you reach from [main Task window](../server/job-tasks)) you set the execution context parameters.
+In the _Execution context_ window you set the execution context parameters. To open it, go to the ***Main settings*** tab of the [main Task window](../server/job-tasks) and click _Change_ under _Execution context_.
  
 **Task > Main settings > Execution** context
 
-![Execution context window](../../../static/img/taskmainexcutioncontext.png)
+![Main settings tab with the Change button and the Execution context window](../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Task%20Main%20Settings/Execution%20Context.png)
 
 **VisualCron Server location**
 

@@ -36,7 +36,7 @@ _Project ID_
 
 The ID of the Google Cloud project. BigQuery Tasks run their queries as jobs in this project, so use a project in which the service account may run jobs, usually your own. To query a public dataset, keep your own project here and name the public tables in the query, for example tables in the "bigquery-public-data" project. The project ID is shown in the Google Cloud console and in BigQuery.
 
-![BigQuery with the project list](../../../static/img/googlebigqueryprojectid.png)
+![Project info card in the Google Cloud console with the project name, project number and project ID](../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Global%20Objects/Global%20-%20Connections/Google%20Cloud/configuration.png)
 
 _JSON key path_
 
@@ -67,7 +67,7 @@ To create a JSON key file, complete the following steps:
 
 1. In the Google Cloud console, open _IAM & Admin_ -> _Service Accounts_ for the project.
 
-   ![The Service accounts page in IAM & Admin](../../../static/img/googleiam1.png)
+   ![The Service accounts page in IAM & Admin](../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Global%20Objects/Global%20-%20Connections/Google%20Cloud/configuration1.png)
 
 2. Click _Create service account_.
 3. Fill in the account details.
@@ -82,7 +82,7 @@ To create a JSON key file, complete the following steps:
 6. Open the _Keys_ tab.
 7. Click _Add key_ -> _Create new key_.
 
-   ![The service account details with the Add key button](../../../static/img/googleiam4.png)
+   ![The Keys tab of the service account with the Add key button and the message that the private key was saved](../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Global%20Objects/Global%20-%20Connections/Google%20Cloud/configurationkeys.png)
 
 8. Select "JSON".
 9. Click _Create_.

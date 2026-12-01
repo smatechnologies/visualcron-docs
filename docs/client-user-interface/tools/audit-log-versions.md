@@ -12,7 +12,9 @@ To open it, do one of the following:
 - In the ***Audit log*** window, double-click a row, or right-click it and click ***Versions and details***; see [Objects - Audit Log](objects-audit-log)
 - Right-click a Job, Task or other object, such as a Connection or Credential, and click ***Versions..***
 
-![Versions window with the version list, Revert to selected button and the Object info tab](../../../static/img/toolsobjectsauditlogversions.png)
+![Audit log window with the Versions and details command on the right-click menu](../../../static/img/Client%20User%20Interface/Main%20Menu/Tools/Objects/versions1.png)
+
+![Versions window with the version list, Revert to selected button and the Object info tab](../../../static/img/Client%20User%20Interface/Main%20Menu/Tools/Objects/versions2.png)
 
 The upper part lists the stored versions with _Event date_, _User_, _Event type_ and _Summary_. When the window opens, the date range is set to the period that holds versions of the object and the list is filled. To change the period, set the dates and click ***Search***. How long versions are kept is set by the audit log settings in [Settings - Log Settings](../server/settings-log-settings).
 

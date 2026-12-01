@@ -34,7 +34,7 @@ Click _Open document/image_ and select a sample file to work with. The file is l
 
 The zoom slider at the bottom of the document area zooms in and out, so that text is easier to see and select. The zoom level does not affect the scan.
 
-![Zoom slider below the document area, with the page number and the zoom level](../../../../../static/img/zoomslider.png)
+![Zoom slider below the document area, with the page number and the zoom level](../../../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Tasks/Image%20Tasks/zoombar.png)
 
 #### Document area
 
@@ -49,15 +49,15 @@ To create a rectangle:
 
 The rectangle turns orange and shows a scan icon while VisualCron previews the scan. When the preview is done, the rectangle turns blue, a Variable is created and selected in the _Variables_ area, and the scan result is shown in the _Table_ and _Text_ tabs below the _Variables_ area.
 
-![Animation of a rectangle drawn around text in a sample invoice, with the Variables area and its Table and Text tabs](../../../../../static/img/clip333444082.gif)
+![Animation of a rectangle drawn around text in a sample invoice, with the Variables area and its Table and Text tabs](../../../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Tasks/Image%20Tasks/Scan_Rectangle.gif)
 
 To delete a rectangle, point to it and click its _Delete_ icon, or click the _Delete_ icon in the _Variables_ area.
 
-![Rectangle around text in a sample invoice, with its Delete icon](../../../../../static/img/deleteicon.png)
+![Scan properties tab with a rectangle around text in a sample invoice and its Delete icon](../../../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Tasks/Image%20Tasks/delete.png)
 
 When you select a rectangle, its scan type is shown on the left and the _Rectangle area settings_ on the right show its settings.
 
-![Type options Barcode, Image, Text and Table, and the Variable name of the selected rectangle](../../../../../static/img/scantype.png)
+![Scan properties tab with the Type options Barcode, Image, Text and Table, and the Variable name of the selected rectangle](../../../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Tasks/Image%20Tasks/variable.png)
 
 VisualCron detects the scan type when it scans, and you can select another type afterward:
 
@@ -76,7 +76,7 @@ The language setting helps VisualCron read the special characters of a language.
 
 #### Rectangle area settings: Scan tab
 
-![Rectangle area settings, Scan tab, with the scan options and the table settings](../../../../../static/img/scantab.png)
+![Scan properties tab with the Rectangle area settings, Scan tab, showing the scan options and the table settings](../../../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Tasks/Image%20Tasks/table.png)
 
 These settings apply to the selected rectangle.
 
@@ -140,7 +140,7 @@ When _Append to file_ is unchecked, the Task replaces the output file each time 
 
 The Task Variables are under the Result node of the Task in the Variables window:
 
-![Variables window with the Result node of a Scan document Task and its Variables](../../../../../static/img/variablesbrowserscandocument.png)
+![Variables window opened from a Scan document (local) Task, with the Result node under Specific task variables](../../../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Tasks/Image%20Tasks/Scan_Variables_Window.png)
 
 ### Output and errors
 
