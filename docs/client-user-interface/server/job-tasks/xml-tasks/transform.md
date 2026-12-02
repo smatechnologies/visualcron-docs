@@ -25,7 +25,7 @@ The File filter selects the XML files to transform; see [File Filter](../../job-
 
 ### Transform: Destination tab
 
-![Transform tab, Destination sub tab, with the XML transform parameters, XSLT parameters and Save to settings](../../../../../static/img/taskxmltransformdestination.png)
+![Transform tab, Destination sub tab, with the XML transform parameters, XSLT parameters and Save to settings](../../../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Tasks/XML%20Tasks/XML_Transform_Destination.png)
 
 **XML transform parameters**
 

@@ -22,7 +22,7 @@ The ***Main settings***, ***Flow***, ***On error***, ***Conditions*** and ***Tim
 
 ### Email - Get headers: Conditions tab
 
-![Email - Get headers tab, Conditions tab with the From address, Subject, Body, Received date and Read option groups](../../../../../static/img/taskemailgetheadersconditions.png)
+![Email - Get headers tab, Conditions tab with the From address, Subject, Body, Received date and Read option groups](../../../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Tasks/Messaging%20Tasks/Email_Get_Headers_Conditions.png)
 
 A message is listed only when it matches every condition that is set.
 
@@ -45,7 +45,7 @@ With IMAP4 and Exchange WebDAV Connections, every _From address_ condition acts 
 
 ### Email - Get headers: Attachment filter tab
 
-![Email - Get headers tab, Attachment filter tab with the File mask and Size groups](../../../../../static/img/taskemailgetheadersattachments.png)
+![Email - Get headers tab, Attachment filter tab with the File mask and Size groups](../../../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Tasks/Messaging%20Tasks/Email_Get_Headers_Attachment_Filter.png)
 
 When _File mask_ is not `*`, or a size check is selected, only messages with at least one matching attachment are listed; messages without attachments are left out.
 

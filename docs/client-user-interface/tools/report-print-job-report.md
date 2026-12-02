@@ -7,7 +7,7 @@ hide_title: 'true'
 
 There is no Print Job report button in the current Client; reports open from the ***Reports*** tab. Each button on the ***Reports*** tab opens its report in a ***Reports*** window, where you can review, print or copy it. For the reports on the tab, see [Reports](../reports).
 
-![Report Printer window from an earlier Client version with a Job report preview](../../../static/img/toolsreportprintjobreport.png)
+![Reports window with the Jobs: Overview report, the two date fields, the Show, Print and Copy HTML buttons and the theme combo box](../../../static/img/Client%20User%20Interface/Main%20Menu/Reports/Reports_Window.png)
 
 ### Report window
 

@@ -7,7 +7,7 @@ hide_title: 'true'
 
 The Print action of the [Task Net - Web Macro](web-macro) prints the current page with the settings below. The action window is titled _Action - Print_.
 
-![Print action window with the printer, page range and orientation settings](../../../../../static/img/printstep.png)
+![Web recorder window with the Action - Print window and the printer, page range and orientation settings](../../../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Tasks/Net%20Tasks/WebMacro_Action_Print.png)
 
 ### Print tab
 

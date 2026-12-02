@@ -38,7 +38,7 @@ Variables can be used in the file path, the XML text, _XPath expression_ and _At
 
 **XML Browser**
 
-![XML Browser window with the XPath field, the XML tree and the results of the selected path](../../../../../static/img/cddddlip0015.png)
+![Read Node tab with the XML Browser window, showing the XPath field and the XML tree](../../../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Tasks/XML%20Tasks/XMLBrowser.png)
 
 The XML Browser shows the XML as a tree. Select a node to get its XPath expression, then click _OK_ to copy the expression to _XPath expression_.
 
