@@ -5,6 +5,12 @@ hide_title: 'true'
 
 ## Change Log
 
+### 13.6.1 [TBD]
+
+#### Bug Fixes
+
+:white_check_mark: Client: Web Macro Recorder Saves the Authenticate Step After the Navigate Step, Failing With "CredentialsModel is not found in current instance" (VCPCM-3753)
+
 ### 13.5.1 [2026-11-08]
 
 #### Notes
