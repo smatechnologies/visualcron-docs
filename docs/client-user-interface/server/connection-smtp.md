@@ -208,3 +208,11 @@ Accounts with 2-Step Verification enabled: Such accounts require an application-
 G Suite users: This setting is hidden if your administrator has locked less secure app account access.
 
 [https://myaccount.google.com/lesssecureapps](https://myaccount.google.com/lesssecureapps)
+
+#### Login lines in the log of a failed email show [credentials redacted]
+
+When an Email - Send Task fails and *Store standard error* is selected, the Task's standard error holds the conversation between VisualCron and the mail server. With *Extended Task debug logging* selected on the Task's ***Main settings*** tab, the same lines are also sent to the Task's output while it runs. When a test in the *Test SMTP Connection* window fails, the conversation follows the error text in the failure message.
+
+In all three places, the lines that carry the sign-in show `[credentials redacted]`. For example, `Sent: AUTH PLAIN [credentials redacted]` replaces the line that sends the sign-in with the AUTH PLAIN method. With a method that answers in several steps, each line the Server sends during the sign-in shows `Sent: [credentials redacted]`. When the mail server rejects a CRAM-MD5 or DIGEST-MD5 sign-in, the error text keeps the server's reply and shows `Command: [credentials redacted]` in place of the sign-in answer.
+
+The rest of the conversation is not changed. The greeting, the commands, the message content and the server's replies still show. There is no setting for this.
