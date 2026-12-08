@@ -7,7 +7,7 @@ hide_title: 'true'
 
 The Download action of the [Task Net - Web Macro](web-macro) saves a file that a web page offers for download. It is created automatically when a download starts while you record, usually after a click. The action window is titled _Action - Download_. For a worked example, see [Download By Search](download-by-search).
 
-![Download action window with the Download tab](../../../../../static/img/embim3.png)
+![Web recorder window with the Action - Download window on the Download tab](../../../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Tasks/Net%20Tasks/WebMacro_Action_Download.png)
 
 ### Download tab
 

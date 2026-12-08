@@ -7,7 +7,7 @@ hide_title: 'true'
 
 The Upload action of the [Task Net - Web Macro](web-macro) uploads one or more files as part of a web macro. The action is created automatically when a file upload is recorded, and you can edit it afterward to make the file selection more dynamic. The action window is titled _Action - Upload_.
 
-![Upload action window with the File filter tab](../../../../../static/img/stepupload.png)
+![Web recorder window with the Action - Upload window on the File filter tab](../../../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Tasks/Net%20Tasks/WebMacro_Action_Upload.png)
 
 ### File filter tab
 

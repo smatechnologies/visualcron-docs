@@ -7,7 +7,7 @@ hide_title: 'true'
 
 The Proxy action of the [Task Net - Web Macro](web-macro) changes the proxy while the macro runs. It overrides the proxy set earlier, on the Task's ***Proxy*** tab or by an earlier Proxy action. The action window is titled _Action - Proxy_. To add it while recording, click _Add Proxy_ on the toolbar of the _Web recorder_ window.
 
-![Proxy action window with the proxy settings](../../../../../static/img/printstep2.png)
+![Web recorder window with the Action - Proxy window and the proxy settings](../../../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Tasks/Tasks/Net%20Tasks/WebMacro_Action_Proxy.png)
 
 ### Proxy tab
 

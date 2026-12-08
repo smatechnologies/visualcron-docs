@@ -40,6 +40,8 @@ The editor shows and hides fields based on these two selections. _Redirect URL_ 
 
 ### Common settings
 
+![Microsoft Graph API Connection, Common settings tab](../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Global%20Objects/Global%20-%20Connections/Microsoft%20Graph%20API/graph.png)
+
 The ***Common settings*** and ***Proxy*** tabs are the same for every Connection type that has them; see [Common settings](global-connections#common-settings) and [Proxy](global-connections#proxy).
 
 _Test_ opens the _Test Microsoft Graph Connection_ window. _From email_ and _To email_ are filled in with the mailbox of the Connection. Click _Test_ in that window: the Server sends a test message with the subject "Test subject (from VisualCron)" from _From email_ to _To email_. The test does not use the ***Proxy*** tab.
@@ -47,6 +49,8 @@ _Test_ opens the _Test Microsoft Graph Connection_ window. _From email_ and _To 
 ### Main settings
 
 These fields are on ***Connection settings*** -> ***Main settings***.
+
+![Microsoft Graph API Connection, Main settings tab with the App-only auth flow and the Certificate credential type](../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Global%20Objects/Global%20-%20Connections/Microsoft%20Graph%20API/graphconfig.png)
 
 _Auth flow_ and _Credential type_
 
@@ -87,6 +91,8 @@ _Authenticate_ / _Test Authentication_
 
 ### Proxy
 
+![Microsoft Graph API Connection, Proxy tab](../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Global%20Objects/Global%20-%20Connections/Microsoft%20Graph%20API/proxy.png)
+
 The Email Tasks that read, delete or move messages, and the Email Trigger, send their mail requests through the proxy on this tab, with the "HTTP Proxy", "SOCKS4" or "SOCKS5" type.
 
 :::warning
@@ -111,6 +117,8 @@ To register the app, complete the following steps:
 8. Copy the _Directory (tenant) ID_ into _Tenant Id_ in the Connection.
 
 The app is registered.
+
+![Overview page of the app registration with the Application (client) ID and the Directory (tenant) ID](../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Global%20Objects/Global%20-%20Connections/Microsoft%20Graph%20API/officeconfig.png)
 
 #### Create a client secret
 
@@ -149,6 +157,8 @@ To add the permissions, complete the following steps:
 5. For "Delegated (interactive)", add a redirect URI that matches _Redirect URL_ in the Connection.
 
 The app can now be used by the Connection.
+
+![API permissions page of the app registration with the Microsoft Graph mail permissions](../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Global%20Objects/Global%20-%20Connections/Microsoft%20Graph%20API/officeapi.png)
 
 :::tip
 
