@@ -5,6 +5,13 @@ hide_title: 'true'
 
 ## Change Log
 
+### Unreleased
+
+#### Bug Fixes
+
+:white_check_mark: Client/Server: SFTP Download "Append if Destination Is Smaller" Options Write the Whole Remote File After the Existing Local File (VCPCM-4444)
+
+
 ### 13.5.1 [2026-11-08]
 
 #### Notes
