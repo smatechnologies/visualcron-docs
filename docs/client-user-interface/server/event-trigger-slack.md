@@ -5,15 +5,22 @@ hide_title: 'true'
 
 ## Event Trigger - Slack
 
-The Slack Trigger fires on new messages that its [Slack Connection](../server/connection-slack) can see. While the Trigger is active, it keeps a real-time connection to Slack open. Each message that matches all conditions below fires the Trigger once; with every condition set to *Don't check*, every message fires it.
+The Slack Trigger fires on new messages that its [Slack Connection](../server/connection-slack) can see. While the Trigger is active, it keeps a Slack Socket Mode connection open. Each message that matches all conditions below fires the Trigger once; with every condition set to *Don't check*, every message fires it.
 
-Every *Polling interval* seconds (***Main settings*** tab), the Trigger pings Slack to keep the connection open, or reconnects if the connection was lost.
+Slack keeps the connection alive, so the Trigger has no *Polling interval* setting. If the connection drops or Slack asks for a new one, the Trigger reconnects on its own and waits up to 30 seconds between attempts after repeated failures. If the first connection attempt fails, the Trigger stays active, writes the reason to the job log and keeps trying.
 
 :::warning
 
-After the Trigger starts, it waits 60 seconds before it begins to watch messages, so messages posted in that minute do not fire it. If the connection to Slack is not ready after the 60 seconds, the Trigger stays active but never fires, also after later reconnects. Deactivate and activate the Trigger to start it again.
+The Trigger receives messages only when all of these are in place:
 
-If the Connection is not authenticated, the Trigger stops and writes "Connection not authenticated" to the log, but still shows as active. Authenticate the Connection, then deactivate and activate the Trigger.
+* Socket Mode is turned on in the Slack app, and the [Slack Connection](../server/connection-slack) has an App-Level Token.
+* The Slack app is subscribed to the bot events "message.channels", "message.groups", "message.im" and "message.mpim".
+* The bot is invited to each channel that the Trigger watches.
+* The Connection was authenticated with the "channels:history", "groups:history", "im:history" and "mpim:history" scopes.
+
+When the Trigger connects, it writes these requirements to the job log once. The steps are in [Connection - Slack](../server/connection-slack#set-up-the-slack-app).
+
+The Trigger turns itself off and writes the reason to the job log when the Connection is not authenticated ("Connection not authenticated"), has no App-Level Token ("Connection has no app-level token configured"), is missing one of the history scopes ("Connection is missing scopes Socket Mode needs to receive messages"; the Connection is also marked as expired), or no longer exists. Fix the cause, then activate the Trigger again.
 
 :::
 

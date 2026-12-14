@@ -49,6 +49,12 @@ _Authenticate_
 
 Opens the Slack authorization page in the web browser. After you allow access, the Slack token is saved in the Connection. The Slack Task and the Slack Trigger use this token.
 
+_App-Level Token_
+
+The App-Level Token of your Slack app, which starts with "xapp-". Only the Slack Trigger needs it, because the Trigger receives messages through Slack Socket Mode. The Slack Task works on a Connection without it. A Trigger on a Connection without an App-Level Token turns itself off and writes the reason to the job log. After you save the Connection, the box shows asterisks.
+
+The web client cannot set this token. A token that is already saved stays in place when you edit the Connection in the web client; to enter a new one, use the Client.
+
 ### Proxy
 
 The Slack Task, the Slack Trigger and _Authenticate_ do not use the settings on this tab. They connect to Slack directly.
@@ -60,13 +66,18 @@ To connect VisualCron to Slack, complete the following steps:
 1. On ***Main settings***, click _Setup application_. The Slack app management page opens.
 2. Create a Slack app in the workspace that VisualCron works with.
 3. Add the _Redirect Url_ value of the Connection, for example "https://localhost:9999", to the redirect URLs of the app.
-4. Add these Bot Token Scopes to the app: "commands", "chat:write", "channels:read", "files:write", "users:read" and "groups:read".
-5. Copy the Client ID of the app into _Client ID_.
-6. Copy the Client Secret of the app into _Client Secret_.
-7. In _Certificate_, select a certificate with a private key.
-8. Click _Authenticate_.
-9. In the web browser, allow the app access to the workspace.
-10. Click _OK_.
+4. Add these Bot Token Scopes to the app: "commands", "chat:write", "channels:read", "files:write", "users:read", "groups:read", "channels:history", "groups:history", "im:history", "mpim:history" and "im:write".
+5. Only for the Slack Trigger: turn on Socket Mode in the app, and create an App-Level Token with the "connections:write" scope.
+6. Only for the Slack Trigger: under Event Subscriptions, subscribe the app to the bot events "message.channels", "message.groups", "message.im" and "message.mpim".
+7. Copy the Client ID of the app into _Client ID_.
+8. Copy the Client Secret of the app into _Client Secret_.
+9. Only for the Slack Trigger: copy the App-Level Token into _App-Level Token_.
+10. In _Certificate_, select a certificate with a private key.
+11. Click _Authenticate_.
+12. In the web browser, allow the app access to the workspace.
+13. Click _OK_.
+
+For the Slack Trigger, also invite the app's bot to each channel that the Trigger watches. Slack delivers no messages from a channel that the bot is not in.
 
 The Connection is ready for the Slack Task and the Slack Trigger. The screenshots below show these steps on the Slack site.
  
@@ -104,6 +115,12 @@ The Redirect URL configured in the Slack app must use HTTPS (for example `https:
 
 #### "Missing scope" error
 
-_Authenticate_ requests these Bot Token Scopes: "commands", "chat:write", "channels:read", "files:write", "users:read" and "groups:read". Add all six to the Slack app, then click _Authenticate_ again.
+_Authenticate_ requests these Bot Token Scopes: "commands", "chat:write", "channels:read", "files:write", "users:read", "groups:read", "channels:history", "groups:history", "im:history", "mpim:history" and "im:write". Add all eleven to the Slack app, then click _Authenticate_ again.
 
-The Connection keeps the scopes that the Slack app granted at the last _Authenticate_. Adding a scope to the Slack app has no effect until you click _Authenticate_ again. Without "files:write", "users:read" or "groups:read", file uploads, the user list or private channel lookups fail.
+The Connection keeps the scopes that the Slack app granted at the last _Authenticate_. Adding a scope to the Slack app has no effect until you click _Authenticate_ again. Without "files:write", "users:read" or "groups:read", file uploads, the user list or private channel lookups fail. Sending a file with _To user_ also needs "im:write".
+
+A Connection that you signed in with before these scopes were added keeps its older grant. The Slack Trigger needs "channels:history", "groups:history", "im:history" and "mpim:history". When one is missing, the Trigger marks the Connection as expired, turns itself off, and writes "Connection is missing scopes Socket Mode needs to receive messages" followed by the four scope names to the job log. Click _Authenticate_ again, then activate the Trigger.
+
+#### "Connection has no app-level token configured" error
+
+A Slack Trigger turns itself off and writes "Connection has no app-level token configured. Slack Socket Mode requires an app-level token (xapp-...) in addition to the bot token." to the job log. Create an App-Level Token with the "connections:write" scope in the Slack app, enter it in _App-Level Token_ on the Connection, then activate the Trigger. Connections saved before the Trigger moved to Socket Mode have no App-Level Token, so each existing Slack Trigger stays off until you enter one.
