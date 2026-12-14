@@ -51,7 +51,19 @@ Opens the Slack authorization page in the web browser. After you allow access, t
 
 ### Proxy
 
-The Slack Task, the Slack Trigger and _Authenticate_ do not use the settings on this tab. They connect to Slack directly.
+The Slack Task, the Slack Trigger, and the user and channel lists in their editors use the settings on this tab when _Proxy type_ is "HTTP Proxy". With "No proxy", "SOCKS4" or "SOCKS5" they connect to Slack directly. _Authenticate_ does not use this tab and always connects directly. For the fields, see [Proxy](global-connections#proxy).
+
+When _Use credentials_ is selected, the user name and password are sent to the proxy.
+
+A Slack Trigger reads the proxy when it starts. After you change the proxy, deactivate and activate the Trigger.
+
+A saved HTTP proxy that cannot be used does not fall back to a direct connection. The Slack Task, the Slack Trigger and the lists fail with an error that names the Connection, and the Slack Trigger is deactivated. A leading `http://` or `https://` on the _Address_ is removed. The proxy cannot be used when:
+
+- the _Address_ is empty
+- the _Port_ is not a number from 1 to 65535
+- the proxy settings cannot be set up; the server log has the error
+
+For the error text, see "Error naming an HTTP proxy on the connection" under Troubleshooting.
 
 ### Set up the Slack app
 
@@ -107,3 +119,18 @@ The Redirect URL configured in the Slack app must use HTTPS (for example `https:
 _Authenticate_ requests these Bot Token Scopes: "commands", "chat:write", "channels:read", "files:write", "users:read" and "groups:read". Add all six to the Slack app, then click _Authenticate_ again.
 
 The Connection keeps the scopes that the Slack app granted at the last _Authenticate_. Adding a scope to the Slack app has no effect until you click _Authenticate_ again. Without "files:write", "users:read" or "groups:read", file uploads, the user list or private channel lookups fail.
+
+#### Error naming an HTTP proxy on the connection
+
+When the Connection has an HTTP proxy that cannot be used, the Slack Task fails and the Slack Trigger is deactivated. The Task reports the error, and the Trigger writes it to the log after "Trigger error:". The message has one of these forms:
+
+- `The HTTP proxy on connection '<name>' has no host.`
+- `The HTTP proxy on connection '<name>' has the port '<port>', which is not a number from 1 to 65535.`
+- `The HTTP proxy on connection '<name>' could not be set up. See the server log for the error.`
+
+`<name>` is the name of the Slack Connection and `<port>` is the port saved on it. To fix it:
+
+1. Open **Manage Connections** and edit the Slack Connection.
+2. Go to the ***Connection settings*** tab, then the ***Proxy*** tab.
+3. Enter the proxy _Address_ and a _Port_ from 1 to 65535, or set _Proxy type_ to "No proxy" to connect directly.
+4. Click OK to save. Then run the Task again, or activate the Trigger.
