@@ -17,6 +17,12 @@ If the Connection is not authenticated, the Trigger stops and writes "Connection
 
 :::
 
+:::note
+
+Each Slack Trigger opens its own connection to Slack, and Slack delivers each message to only one of the open connections of a Slack app. If two Triggers use the same Slack app, or two VisualCron servers share one Slack app, each receives only some of the messages and can miss messages that the other one gets. To make sure every Trigger receives every message, give each Trigger its own Slack app and its own Slack Connection.
+
+:::
+
 The settings are on the ***Slack*** tab.
 
 ![Slack tab of the Add/Edit event window with the Connection list and the Text pattern, User name, Channel name and Received date groups, each set to Don't check](../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Jobs/Job%20Triggers/Event%20Triggers/Event%20Trigger%20-%20Slack.png)
