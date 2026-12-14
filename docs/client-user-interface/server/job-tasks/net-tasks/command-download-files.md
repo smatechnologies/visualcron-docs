@@ -59,7 +59,7 @@ A mask without wildcards gives every downloaded file the same local name, so eac
 
 :::warning
 
-The three "Append if destination is smaller" options add to the local file in different ways. On FTP and FTPS Connections, only the part of the remote file that is missing from the local file is downloaded and added. On SFTP and SCP Connections, the whole remote file is added to the end of the local file, so the local file then holds its old content followed by the complete remote file. On SFTP and SCP Connections, use "Overwrite - always if existing" to replace a partly downloaded file.
+The three "Append if destination is smaller" options add to the local file in different ways. On FTP, FTPS and SFTP Connections, only the part of the remote file that is missing from the local file is downloaded and added. On SCP Connections, the whole remote file is added to the end of the local file, so the local file then holds its old content followed by the complete remote file. On SCP Connections, use "Overwrite - always if existing" to replace a partly downloaded file.
 
 :::
 
@@ -82,12 +82,12 @@ The three "Append if destination is smaller" options add to the local file in di
   How the retry works depends on the protocol:
 
   - FTP and FTPS: the download continues from where it stopped, but only when _Download file mask_ is `*` and the file is in the current folder of the Connection; otherwise the file is not tried again and is skipped
-  - SFTP: the whole remote file is downloaded again and added to the end of what the failed try had written
+  - SFTP: with the three "Append if destination is smaller" options, the download continues from the end of the local file and only the missing part is added; with any other _Overwrite options_ setting, the whole remote file is downloaded again and added to the end of what the failed try had written
   - SCP: the download is not tried again; VisualCron waits for the set number of tries, then skips the file
 
 :::warning
 
-With this option selected, a file that still fails after the last try is skipped without an error, and the command continues with the next file. On SCP Connections this happens to every failed file. On SFTP Connections, a file that failed partway holds the part from the failed try followed by the complete file. If _Delete source file after copy_ is also selected, the remote file is deleted. On SFTP and SCP Connections, leave this option cleared, so that a failed download fails the command. On FTP and FTPS Connections, check the Task output, which lists the downloaded files.
+With this option selected, a file that still fails after the last try is skipped without an error, and the command continues with the next file. On SCP Connections this happens to every failed file. On SFTP Connections with any _Overwrite options_ setting other than the three "Append if destination is smaller" options, a file that failed partway holds the part from the failed try followed by the complete file. If _Delete source file after copy_ is also selected, the remote file is deleted. On SFTP and SCP Connections, leave this option cleared, so that a failed download fails the command. On FTP and FTPS Connections, check the Task output, which lists the downloaded files.
 
 :::
 
