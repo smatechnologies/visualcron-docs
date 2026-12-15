@@ -73,11 +73,10 @@ Enter a value or click the *Variables* icon to open the Variables list.
  
 **Task Flow control**
 
-:::warning
-For the *On success*, *On error* and *On complete* events, *Stop Job*, *Continue to next Task in order*,
-*Wait*, *Go to Task* and *Stop Job and run specified Job* take effect only when the Job has
-*Run Tasks in order* selected (see [Job - Main Settings](job-main-settings)). Otherwise only
-*Run Notification* actions run.
+:::note
+When the Job has *Run Tasks in order* cleared (see [Job - Main Settings](job-main-settings)), its Tasks
+run at the same time, and some actions work differently. See
+[Jobs with Run Tasks in order cleared](#jobs-with-run-tasks-in-order-cleared).
 :::
 
 The flow control group controls the action when the Task Condition has been matched with event and condition.
@@ -125,3 +124,44 @@ On the first Task of a Job there is no previous Task, and the Job fails.
 Deactivates the current Job after the action. With *Wait* ... *and retry Task*, it is ignored when the last
 retry fails and the Job stops. See
 [Activate/Deactivate Job](../server-group-job-task-area/job-list/activate-deactivate-job).
+
+### Jobs with Run Tasks in order cleared
+
+When *Run Tasks in order* is cleared, the Tasks of a Job run at the same time, so there is no next
+Task to continue with. The *On success*, *On error* and *On complete* flows of a Task work as in a Job
+that runs its Tasks in order, with these differences:
+
+* *Stop Job* - stops the Job and the Tasks that are still running. Every new Task has an *On error*
+  flow with *Stop Job*, so by default the first failing Task stops the Job. When other Tasks were still
+  running, the Job ends with a failure and its Job *On error* flows run.
+* *Continue to next Task in order* - the other Tasks are already running, so only *Deactivate Task*
+  and *Deactivate Job* take effect.
+* *Wait and retry* - waits, then runs the Task again while the other Tasks keep running. The Job keeps
+  running until its waiting retries have run. Before each retry, the Task Conditions and the *On start*
+  flows with *If other value* are checked again. When the retries are used up, the Job stops as with
+  *Stop Job*, or, with *If finally failing, go to Task*, the named Task runs as with *Go to Task*.
+* *Go to Task* - runs the named Task next to the other Tasks. *Run following Tasks in order* has no
+  effect. If the named Task is already running in this Job, nothing starts and an error is written to
+  the log.
+* *Stop Job and run specified Job* - starts the specified Job, then stops the current Job and its
+  running Tasks as *Stop Job* does. Each specified Job starts at most once per run of the current Job,
+  also when the flows of several Tasks name it.
+* *Run Notification* - runs the Notification.
+
+A Task Condition that exits the Job, or an *On start* flow with *Stop Job*, also stops the Tasks that
+are already running.
+
+Flows match on the same exit code result as in a Job that runs its Tasks in order. A Task whose exit
+code settings raise or suppress an error, or that returns an exit code its exit code collection does
+not list, can therefore send different *On success* and *On error* Notifications than in earlier
+versions. When no flow matches, VisualCron adds the Task's default flow for that result. When still no
+flow matches, the Job fails and stops.
+
+When the Job stops, the flows of the stopped Tasks still run, so they can send Notifications, apply
+*Deactivate Task* and *Deactivate Job*, or start another Job. No Task of the stopped Job starts again.
+
+Before a retry, or before a Task that *Go to Task* starts, *Deactivate Task* in an *On start* flow with
+*If other value* deactivates the Task that the flow belongs to.
+
+In earlier versions, only *Run Notification* actions of these flows had any effect in a Job with
+*Run Tasks in order* cleared.
