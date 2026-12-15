@@ -5,17 +5,42 @@ hide_title: 'true'
 
 ## Change Log
 
-### Unreleased
-
-#### Bug Fixes
-
-:white_check_mark: Server: Task Flow Wait and Retry Ignored When Run Tasks in Order Is Unchecked (VCPCM-1721)
+### 13.5.1 [2026-11-08]
 
 #### Notes
 
-:memo: Server: Jobs with "Run Tasks in order" unchecked now honor the Task Flow On success/On error actions Wait and retry and Stop Job and run specified Job, and the Deactivate Task/Deactivate Job options. These flows were previously ignored in that mode, so review such Jobs before upgrading: they may now retry Tasks, start other Jobs or deactivate Tasks and Jobs, and a Job stays running while a retry is waiting. See [Task - Flow](client-user-interface/server/task-flow). (VCPCM-1721)
+:memo: Client/Server: The web client no longer offers the Yahoo, OpenID, and Facebook sign-in options, which no longer worked. Google and Windows Live sign-in are unchanged. (VCPCM-4126)
 
-:memo: Server: Jobs with "Run Tasks in order" unchecked now log an error when a Task Flow uses Stop Job or Go to Task, which are not supported in that mode. The log entry contains "is not supported when 'Run Tasks in order' is unchecked". Unchanged default flows do not log. (VCPCM-1721)
+#### Features
+
+:star: Client/Server: Security Improvements Including Third-Party Dependencies (VCPCM-3247)
+
+:star: Client/Server: PowerShell Task - Added "Treat Warnings as Errors" Setting (VCPCM-4037)
+
+
+#### Bug Fixes
+
+:white_check_mark: Client/Server: SQL Task Date User Variables Fail With FormatException on OLEDB "Date" Parameters (VCPCM-3752)
+
+:white_check_mark: Client/Server: Loop Jobs Abort After One Iteration and Falsely Report Success (VCPCM-3661)
+
+:white_check_mark: Client/Server: Run From This Task Not Honored in Load Balancing Mode (VCPCM-3656)
+
+:white_check_mark: Client/Server: Execute Task Timeout Timer NullReferenceException Crashes Service When Cleanup Releases Process (VCPCM-3824)
+
+:white_check_mark: Client/Server: JSON Browser Takes a Long Time to Pop Up (VCPCM-3857)
+
+:white_check_mark: Client: PGP Key Export Saves to Workstation Instead of Server When Connected Remotely (VCPCM-3818)
+
+:white_check_mark: Client/Server: Queued Synchronous Job Re-Run Stalls Every Queue Jobs Trigger (VCPCM-3100)
+
+:white_check_mark: Client/Server: Flow Chart Tool Job Dropdown Fails to Populate (VCPCM-3887)
+
+:white_check_mark: Client/Server: SFTPAdvanced MFT Endpoint Rejects Wizard-Made Certificates (VCPCM-3876)
+
+:white_check_mark: Client/Server: Extended Task Debug Logging Corrupts Standard Output/Error of Following Task (VCPCM-3937)
+
+:white_check_mark: Client/Server: "On Running Longer Than" Flows Fire Before the Task Has Started (VCPCM-3865)
 
 ### 13.4.2 [2026-09-12]
 
