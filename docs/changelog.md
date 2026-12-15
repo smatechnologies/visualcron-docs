@@ -5,6 +5,16 @@ hide_title: 'true'
 
 ## Change Log
 
+### Unreleased
+
+#### Notes
+
+:memo: Server: Jobs with "Run Tasks in order" unchecked run Task Flow actions the same way as Jobs that run their Tasks in order, as far as parallel execution allows. A failing Task's On error flows take effect, the default "Stop Job" flow included: the first failing Task stops the Job and its running Tasks, and a Job stopped by a flow while other Tasks run ends with Failure. "Wait and retry" retries the Task, and the Job completes after its pending retries. "Stop Job and run specified Job" starts the other Job once. "Go to Task" starts the named Task unless it is already running. Flows match on the same exit code result as in Jobs that run their Tasks in order, which can change the On error and On success notifications of Tasks with a raise error rule or an exit code that the collection doesn't list. Before you upgrade, review parallel Jobs whose Tasks should keep running after another Task fails, and change their "Stop Job" flows. See [Task - Flow](client-user-interface/server/task-flow#jobs-with-run-tasks-in-order-cleared). (VCPCM-1721)
+
+#### Bug Fixes
+
+:white_check_mark: Server: Task Flow Wait and Retry Ignored When Run Tasks in Order Is Unchecked (VCPCM-1721)
+
 ### 13.5.1 [2026-11-08]
 
 #### Notes

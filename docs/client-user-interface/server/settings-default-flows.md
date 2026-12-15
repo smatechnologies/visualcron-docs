@@ -25,7 +25,7 @@ _Server_ -> _Main settings_ -> _Settings_ -> **_Default flows_** -> _Add_ -> _Jo
 
 ![The Job Flow window with the Job Condition On complete and Always, and the Job flow control options Stop Job, Wait and retry Job, Run Job, Run Notification and Deactivate Job](../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Main%20Settings/Edit%20Job%20Flow.png)
 
-Click _Apply settings_ to save your changes. New Jobs and Tasks get the default flows that were saved at the time you create them. Every new Task also gets two Flows of its own: _On success_ with _Continue with next Task_, and _On error_ with _Stop Job_.
+Click _Apply settings_ to save your changes. New Jobs and Tasks get the default flows that were saved at the time you create them. Every new Task also gets two Flows of its own: _On success_ with _Continue with next Task_, and _On error_ with _Stop Job_. In a Job with _Run Tasks in order_ cleared, the _On error_ flow with _Stop Job_ stops the Job and its running Tasks when the first Task fails (see [Jobs with Run Tasks in order cleared](task-flow#jobs-with-run-tasks-in-order-cleared)).
 
 ### Add a default flow to existing Jobs or Tasks
 

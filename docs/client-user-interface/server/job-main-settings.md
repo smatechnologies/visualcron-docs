@@ -75,11 +75,11 @@ Available only when *Do not start if job is already running* is selected. Instea
 Selected by default: the Job runs its Tasks one at a time, in the order set on the **_Tasks_** tab. When it is cleared, the Tasks start without waiting for each other, which can shorten the run when Tasks wait on external systems. With it cleared:
 
 * the Job cannot contain [Loops](job-tasks-loop-functionality); the Client does not save it
-* for the *On error*, *On success* and *On complete* events, Task [Flow](task-flow) actions other than *Run Notification* are not carried out
+* Task [Flow](task-flow) actions on the *On error*, *On success* and *On complete* events work as described in [Jobs with Run Tasks in order cleared](task-flow#jobs-with-run-tasks-in-order-cleared)
 
 :::warning
 
-With *Run Tasks in order* cleared, retries and other Task flow actions on those events are ignored without a message. Job flows are not affected.
+Every new Task has an *On error* flow with *Stop Job*. With *Run Tasks in order* cleared, the first failing Task therefore stops the Job and the Tasks that are still running. If the other Tasks should keep running when one fails, change the *On error* flow of that Task, for example to *Continue to next Task in order*. Job flows are not affected.
 
 :::
  
