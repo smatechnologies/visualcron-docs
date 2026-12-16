@@ -67,9 +67,11 @@ These types are described on their own pages:
 * [*Azure Queue Storage*](event-trigger-azure-queue-storage)
 * [*Slack*](event-trigger-slack)
 * [*TCP*](event-trigger-tcp)
+* [*Webmacro*](event-trigger-webmacro)
+* [*Web service*](event-trigger-web-service)
 * [*Desktop trigger*](event-trigger-desktop)
 
-Pages for Microsoft Teams, Sharepoint file, PeopleSoft, HTTP, WebService, Webmacro trigger and Folder are not yet
+Pages for Microsoft Teams, Sharepoint file, PeopleSoft, HTTP and Folder are not yet
 available.
 
 The [*Custom*](event-trigger-custom) type (a custom WMI query) is not offered in the *Add* menu or in the type list
