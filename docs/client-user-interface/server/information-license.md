@@ -17,7 +17,7 @@ _Server_ -> _Information_ -> _License_
 - _Activate_: opens the _Activation_ window; available only while the Server is not activated
 - _Deactivate_: available only when the Server is activated; after you confirm, the activation code is released so you can use it on another computer; the Server returns to trial, and if its trial period has ended, Load balancing stops at once
 - _Copy activation code to clipboard_: available only when the Server is activated; copies the activation code and confirms in a message
-- _Refresh license data_: checks the Server's license with VisualCron from the computer running the Client and sends the result to the Server; that computer needs Internet access. If Load balancing stopped because the license expired, the refresh also starts it again
+- _Refresh license data_: checks the Server's license with VisualCron from the computer running the Client and sends the result to the Server; that computer needs Internet access. If Load balancing stopped because the license expired, the refresh also starts it again, when the Client is connected to the Server
 
 _Deactivate_ runs on the computer running the Client, as online activation does, so that computer needs Internet access. If the license has no active maintenance or subscription, the Client shows a message that one is needed to move or deactivate the license.
 
