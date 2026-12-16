@@ -838,6 +838,21 @@ module.exports = {
                   },
                   {
                     type: 'category',
+                    label: 'Amazon DynamoDB Tasks',
+                    collapsed: true,
+                    items: [
+                      'client-user-interface/server/job-tasks/amazon-dynamodb-tasks/list-tables',
+                      'client-user-interface/server/job-tasks/amazon-dynamodb-tasks/create-table',
+                      'client-user-interface/server/job-tasks/amazon-dynamodb-tasks/update-table',
+                      'client-user-interface/server/job-tasks/amazon-dynamodb-tasks/delete-table',
+                      'client-user-interface/server/job-tasks/amazon-dynamodb-tasks/describe-table',
+                      'client-user-interface/server/job-tasks/amazon-dynamodb-tasks/query-item',
+                      'client-user-interface/server/job-tasks/amazon-dynamodb-tasks/get-item',
+                      'client-user-interface/server/job-tasks/amazon-dynamodb-tasks/delete-item',
+                    ],
+                  },
+                  {
+                    type: 'category',
                     label: 'Azure Tasks',
                     collapsed: true,
                     items: [

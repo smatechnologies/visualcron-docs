@@ -3084,6 +3084,70 @@
         "Definitions/Tasks/clsTask.vb"
       ]
     },
+    "client-user-interface/server/job-tasks/amazon-dynamodb-tasks/list-tables": {
+      "chmFile": "task-amazon-dynamodb---list-tables.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-dynamodb-tasks/list-tables.md",
+      "label": "Task Amazon DynamoDB - List Tables",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-dynamodb-tasks/create-table": {
+      "chmFile": "task-amazon-dynamodb---create-table.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-dynamodb-tasks/create-table.md",
+      "label": "Task Amazon DynamoDB - Create Table",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-dynamodb-tasks/update-table": {
+      "chmFile": "task-amazon-dynamodb---update-table.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-dynamodb-tasks/update-table.md",
+      "label": "Task Amazon DynamoDB - Update Table",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-dynamodb-tasks/delete-table": {
+      "chmFile": "task-amazon-dynamodb---delete-table.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-dynamodb-tasks/delete-table.md",
+      "label": "Task Amazon DynamoDB - Delete Table",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-dynamodb-tasks/describe-table": {
+      "chmFile": "task-amazon-dynamodb---describe-table.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-dynamodb-tasks/describe-table.md",
+      "label": "Task Amazon DynamoDB - Describe Table",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-dynamodb-tasks/query-item": {
+      "chmFile": "task-amazon-dynamodb---query-item.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-dynamodb-tasks/query-item.md",
+      "label": "Task Amazon DynamoDB - Query Item",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-dynamodb-tasks/get-item": {
+      "chmFile": "task-amazon-dynamodb---get-item.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-dynamodb-tasks/get-item.md",
+      "label": "Task Amazon DynamoDB - Get Item",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-dynamodb-tasks/delete-item": {
+      "chmFile": "task-amazon-dynamodb---delete-item.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-dynamodb-tasks/delete-item.md",
+      "label": "Task Amazon DynamoDB - Delete Item",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
     "client-user-interface/server/job-tasks/azure-tasks/overview": {
       "chmFile": "azure-tasks.htm",
       "mdFile": "docs/client-user-interface/server/job-tasks/azure-tasks/overview.md",
