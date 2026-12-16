@@ -49,6 +49,8 @@ When the maintenance or subscription of a Server expires, the Server stops these
 * On a perpetual license, *Robot* and *Job Report* Tasks, which fail with the reason in their error output
 * Load balancing: Flows, the Broker if the Server acts as Broker, and the connection to a Broker if the Server is a Server Agent
 
+After you renew, Load balancing starts again by itself once the Server gets the renewed date, with no restart.
+
 To keep them running, renew before the expiration date shown in the *Expiration* column (see [Maintenance and subscription expiration](maintenance-expiration)). On a perpetual license, you can also set load-balanced Jobs to *Execute locally only* (see [Job - Agent Distribution](../client-user-interface/server/job-agent-distribution)).
 
 :::
@@ -61,7 +63,7 @@ VisualCron checks each license online regularly, to confirm the activation code 
 
 This will depend on the license that you have: 
 
-* Subscription licenses: VisualCron will stop executing Jobs.
+* Subscription licenses: VisualCron will stop executing Jobs. About 5 days after the end date, the Client disconnects from the Server at its next license check.
 * Perpetual licenses: The license itself is perpetual so it is forever but it is bound to a specific version. In order to update and get priority support, you need to renew. Also, Perpetual licenses cannot be renewed after they've expired, and a new license would have to be purchased at https://admin.visualcron.com/order.aspx.
 
 On a perpetual license, Jobs keep running after the maintenance expires, except those listed in the warning under [Features that need an active maintenance or subscription](#features-that-need-an-active-maintenance-or-subscription).
