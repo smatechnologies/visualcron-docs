@@ -645,6 +645,16 @@
       "mdFile": "docs/client-user-interface/server/event-trigger-tcp.md",
       "label": "Event Trigger - TCP"
     },
+    "client-user-interface/server/event-trigger-webmacro": {
+      "chmFile": "event-trigger---webmacro.htm",
+      "mdFile": "docs/client-user-interface/server/event-trigger-webmacro.md",
+      "label": "Event Trigger - Webmacro"
+    },
+    "client-user-interface/server/event-trigger-web-service": {
+      "chmFile": "event-trigger---web-service.htm",
+      "mdFile": "docs/client-user-interface/server/event-trigger-web-service.md",
+      "label": "Event Trigger - Web Service"
+    },
     "client-user-interface/server/event-trigger-sql": {
       "chmFile": "event_trigger_-_sql.htm",
       "mdFile": "docs/client-user-interface/server/event-trigger-sql.md",
@@ -1127,6 +1137,22 @@
         "Definitions/Tasks/clsTask.vb"
       ]
     },
+    "client-user-interface/server/job-tasks/net-tasks/webdav-list-items": {
+      "chmFile": "task_net_-_webdav_-_list_items.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/net-tasks/webdav-list-items.md",
+      "label": "Task Net - WebDAV - List Items",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/net-tasks/webdav-list-folders": {
+      "chmFile": "task_net_-_webdav_-_list_folders.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/net-tasks/webdav-list-folders.md",
+      "label": "Task Net - WebDAV - List Folders",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
     "client-user-interface/server/job-tasks/messaging-tasks/overview": {
       "chmFile": "messaging-tasks.htm",
       "mdFile": "docs/client-user-interface/server/job-tasks/messaging-tasks/overview.md",
@@ -1164,6 +1190,11 @@
       "chmFile": "task-messaging---email---delmess.htm",
       "mdFile": "docs/client-user-interface/server/job-tasks/messaging-tasks/email-delete-messages.md",
       "label": "Task Messaging - Email - Delete Messages"
+    },
+    "client-user-interface/server/job-tasks/messaging-tasks/email-move-messages": {
+      "chmFile": "task-messaging---email---movemess.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/messaging-tasks/email-move-messages.md",
+      "label": "Task Messaging - Email - Move Messages"
     },
     "client-user-interface/server/job-tasks/messaging-tasks/xendapp": {
       "chmFile": "task_messaging_-_xendapp.htm",
@@ -1462,6 +1493,22 @@
       "chmFile": "task_encryption_-_decrypt_symm.htm",
       "mdFile": "docs/client-user-interface/server/job-tasks/encryption-tasks/decrypt-symmetric.md",
       "label": "Task Encryption - Decrypt (Symmetric)",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/encryption-tasks/encrypt-asymmetric": {
+      "chmFile": "task_encryption_-_encrypt_asymm.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/encryption-tasks/encrypt-asymmetric.md",
+      "label": "Task Encryption - Encrypt (Asymmetric)",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/encryption-tasks/decrypt-asymmetric": {
+      "chmFile": "task_encryption_-_decrypt_asymm.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/encryption-tasks/decrypt-asymmetric.md",
+      "label": "Task Encryption - Decrypt (Asymmetric)",
       "helpKeywordSources": [
         "Definitions/Tasks/clsTask.vb"
       ]
@@ -3033,6 +3080,150 @@
       "chmFile": "task-amazon-ec2---list-key-pair.htm",
       "mdFile": "docs/client-user-interface/server/job-tasks/amazon-ec2-tasks/list-key-pairs.md",
       "label": "Task Amazon EC2 - List Key Pairs",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-ec2-tasks/create-image": {
+      "chmFile": "task-amazon-ec2---create-image.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-ec2-tasks/create-image.md",
+      "label": "Task Amazon EC2 - Create Image",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-ec2-tasks/unregister-image": {
+      "chmFile": "task-amazon-ec2---unregister-image.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-ec2-tasks/unregister-image.md",
+      "label": "Task Amazon EC2 - Unregister Image",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-dynamodb-tasks/list-tables": {
+      "chmFile": "task-amazon-dynamodb---list-tables.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-dynamodb-tasks/list-tables.md",
+      "label": "Task Amazon DynamoDB - List Tables",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-dynamodb-tasks/create-table": {
+      "chmFile": "task-amazon-dynamodb---create-table.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-dynamodb-tasks/create-table.md",
+      "label": "Task Amazon DynamoDB - Create Table",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-dynamodb-tasks/update-table": {
+      "chmFile": "task-amazon-dynamodb---update-table.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-dynamodb-tasks/update-table.md",
+      "label": "Task Amazon DynamoDB - Update Table",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-dynamodb-tasks/delete-table": {
+      "chmFile": "task-amazon-dynamodb---delete-table.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-dynamodb-tasks/delete-table.md",
+      "label": "Task Amazon DynamoDB - Delete Table",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-dynamodb-tasks/describe-table": {
+      "chmFile": "task-amazon-dynamodb---describe-table.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-dynamodb-tasks/describe-table.md",
+      "label": "Task Amazon DynamoDB - Describe Table",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-dynamodb-tasks/query-item": {
+      "chmFile": "task-amazon-dynamodb---query-item.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-dynamodb-tasks/query-item.md",
+      "label": "Task Amazon DynamoDB - Query Item",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-dynamodb-tasks/get-item": {
+      "chmFile": "task-amazon-dynamodb---get-item.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-dynamodb-tasks/get-item.md",
+      "label": "Task Amazon DynamoDB - Get Item",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-dynamodb-tasks/delete-item": {
+      "chmFile": "task-amazon-dynamodb---delete-item.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-dynamodb-tasks/delete-item.md",
+      "label": "Task Amazon DynamoDB - Delete Item",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-simpledb-tasks/list-domains": {
+      "chmFile": "task-amazon-simpledb---list-domains.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-simpledb-tasks/list-domains.md",
+      "label": "Task Amazon SimpleDB - List Domains",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-simpledb-tasks/create-domain": {
+      "chmFile": "task-amazon-simpledb---create-domain.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-simpledb-tasks/create-domain.md",
+      "label": "Task Amazon SimpleDB - Create Domain",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-simpledb-tasks/delete-domain": {
+      "chmFile": "task-amazon-simpledb---delete-domain.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-simpledb-tasks/delete-domain.md",
+      "label": "Task Amazon SimpleDB - Delete Domain",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-simpledb-tasks/get-domain-metadata": {
+      "chmFile": "task-amazon-simpledb---get-domain-metadata.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-simpledb-tasks/get-domain-metadata.md",
+      "label": "Task Amazon SimpleDB - Get Domain Metadata",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-simpledb-tasks/put-attributes": {
+      "chmFile": "task-amazon-simpledb---put-attributes.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-simpledb-tasks/put-attributes.md",
+      "label": "Task Amazon SimpleDB - Put Attributes",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-simpledb-tasks/get-attributes": {
+      "chmFile": "task-amazon-simpledb---get-attributes.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-simpledb-tasks/get-attributes.md",
+      "label": "Task Amazon SimpleDB - Get Attributes",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-simpledb-tasks/delete-attributes": {
+      "chmFile": "task-amazon-simpledb---delete-attributes.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-simpledb-tasks/delete-attributes.md",
+      "label": "Task Amazon SimpleDB - Delete Attributes",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-simpledb-tasks/select": {
+      "chmFile": "task-amazon-simpledb---select.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-simpledb-tasks/select.md",
+      "label": "Task Amazon SimpleDB - Select",
       "helpKeywordSources": [
         "Definitions/Tasks/clsTask.vb"
       ]

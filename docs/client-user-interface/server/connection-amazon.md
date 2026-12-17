@@ -116,3 +116,9 @@ Select an Amazon region in _Region_.
 #### HTTP request failed with code 400 (Bad Request). Error code: AuthorizationHeaderMalformed
 
 The selected region does not match the region of the bucket. Select the bucket's region in _Region_.
+
+#### A WebException with status NameResolutionFailure was thrown
+
+An Amazon SimpleDB Task shows this error when the _Region_ of the Connection is a region that does not offer SimpleDB, for example "us-east-2". Amazon SimpleDB is available only in some AWS regions. _Test_ can still pass for the same Connection, because _Test_ connects to Amazon S3 only.
+
+Select a region that offers SimpleDB in _Region_, for example "us-east-1". To keep the region for Tasks that use other Amazon services, clone the Connection and change _Region_ on the clone, then select the clone in the SimpleDB Tasks.
