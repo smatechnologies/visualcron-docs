@@ -834,6 +834,8 @@ module.exports = {
                       'client-user-interface/server/job-tasks/amazon-ec2-tasks/delete-snapshot',
                       'client-user-interface/server/job-tasks/amazon-ec2-tasks/create-snapshot',
                       'client-user-interface/server/job-tasks/amazon-ec2-tasks/list-key-pairs',
+                      'client-user-interface/server/job-tasks/amazon-ec2-tasks/create-image',
+                      'client-user-interface/server/job-tasks/amazon-ec2-tasks/unregister-image',
                     ],
                   },
                   {
@@ -849,6 +851,21 @@ module.exports = {
                       'client-user-interface/server/job-tasks/amazon-dynamodb-tasks/query-item',
                       'client-user-interface/server/job-tasks/amazon-dynamodb-tasks/get-item',
                       'client-user-interface/server/job-tasks/amazon-dynamodb-tasks/delete-item',
+                    ],
+                  },
+                  {
+                    type: 'category',
+                    label: 'Amazon SimpleDB Tasks',
+                    collapsed: true,
+                    items: [
+                      'client-user-interface/server/job-tasks/amazon-simpledb-tasks/list-domains',
+                      'client-user-interface/server/job-tasks/amazon-simpledb-tasks/create-domain',
+                      'client-user-interface/server/job-tasks/amazon-simpledb-tasks/delete-domain',
+                      'client-user-interface/server/job-tasks/amazon-simpledb-tasks/get-domain-metadata',
+                      'client-user-interface/server/job-tasks/amazon-simpledb-tasks/put-attributes',
+                      'client-user-interface/server/job-tasks/amazon-simpledb-tasks/get-attributes',
+                      'client-user-interface/server/job-tasks/amazon-simpledb-tasks/delete-attributes',
+                      'client-user-interface/server/job-tasks/amazon-simpledb-tasks/select',
                     ],
                   },
                   {

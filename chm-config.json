@@ -3084,6 +3084,22 @@
         "Definitions/Tasks/clsTask.vb"
       ]
     },
+    "client-user-interface/server/job-tasks/amazon-ec2-tasks/create-image": {
+      "chmFile": "task-amazon-ec2---create-image.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-ec2-tasks/create-image.md",
+      "label": "Task Amazon EC2 - Create Image",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-ec2-tasks/unregister-image": {
+      "chmFile": "task-amazon-ec2---unregister-image.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-ec2-tasks/unregister-image.md",
+      "label": "Task Amazon EC2 - Unregister Image",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
     "client-user-interface/server/job-tasks/amazon-dynamodb-tasks/list-tables": {
       "chmFile": "task-amazon-dynamodb---list-tables.htm",
       "mdFile": "docs/client-user-interface/server/job-tasks/amazon-dynamodb-tasks/list-tables.md",
@@ -3144,6 +3160,70 @@
       "chmFile": "task-amazon-dynamodb---delete-item.htm",
       "mdFile": "docs/client-user-interface/server/job-tasks/amazon-dynamodb-tasks/delete-item.md",
       "label": "Task Amazon DynamoDB - Delete Item",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-simpledb-tasks/list-domains": {
+      "chmFile": "task-amazon-simpledb---list-domains.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-simpledb-tasks/list-domains.md",
+      "label": "Task Amazon SimpleDB - List Domains",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-simpledb-tasks/create-domain": {
+      "chmFile": "task-amazon-simpledb---create-domain.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-simpledb-tasks/create-domain.md",
+      "label": "Task Amazon SimpleDB - Create Domain",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-simpledb-tasks/delete-domain": {
+      "chmFile": "task-amazon-simpledb---delete-domain.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-simpledb-tasks/delete-domain.md",
+      "label": "Task Amazon SimpleDB - Delete Domain",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-simpledb-tasks/get-domain-metadata": {
+      "chmFile": "task-amazon-simpledb---get-domain-metadata.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-simpledb-tasks/get-domain-metadata.md",
+      "label": "Task Amazon SimpleDB - Get Domain Metadata",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-simpledb-tasks/put-attributes": {
+      "chmFile": "task-amazon-simpledb---put-attributes.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-simpledb-tasks/put-attributes.md",
+      "label": "Task Amazon SimpleDB - Put Attributes",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-simpledb-tasks/get-attributes": {
+      "chmFile": "task-amazon-simpledb---get-attributes.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-simpledb-tasks/get-attributes.md",
+      "label": "Task Amazon SimpleDB - Get Attributes",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-simpledb-tasks/delete-attributes": {
+      "chmFile": "task-amazon-simpledb---delete-attributes.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-simpledb-tasks/delete-attributes.md",
+      "label": "Task Amazon SimpleDB - Delete Attributes",
+      "helpKeywordSources": [
+        "Definitions/Tasks/clsTask.vb"
+      ]
+    },
+    "client-user-interface/server/job-tasks/amazon-simpledb-tasks/select": {
+      "chmFile": "task-amazon-simpledb---select.htm",
+      "mdFile": "docs/client-user-interface/server/job-tasks/amazon-simpledb-tasks/select.md",
+      "label": "Task Amazon SimpleDB - Select",
       "helpKeywordSources": [
         "Definitions/Tasks/clsTask.vb"
       ]
