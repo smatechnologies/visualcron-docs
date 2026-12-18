@@ -1,1 +1,7 @@
 * @smatechnologies/docs
+
+# The pull request check and the deploy workflow live under .github/, and the Dockerfile
+# installs the packages the check scans. Once code owner review is on in main-ruleset, a change
+# to either needs an approval from one of these owners.
+/.github/ @pshalamitski @rweesner
+/Dockerfile @pshalamitski @rweesner
