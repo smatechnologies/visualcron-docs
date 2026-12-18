@@ -48,3 +48,4 @@ hhc.exe chm-output/VisualCron.hhp    # 2. Compile into VisualCron.chm (returns e
 1. Create the Markdown file under `docs/` and add it to `sidebars.js`.
 2. Add a mapping entry in `chm-config.json` with `chmFile`, `mdFile`, `label`, and (if applicable) `helpKeywordSources`.
 3. Run `npm run build:chm` and compile with `hhc.exe` to verify the topic appears in the CHM.
+VCW-1779 retarget test line.
