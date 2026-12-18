@@ -1,6 +1,9 @@
 # Dependencies
 /node_modules
 
+# The repository installs with npm from package-lock.json.
+yarn.lock
+
 # Production
 /build
 

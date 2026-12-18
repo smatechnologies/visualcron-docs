@@ -262,10 +262,11 @@ go-ahead (see "Publishing is the owner's decision" above). Fetching `origin` to 
    Only hit, drop-down, hamburger and dialog box are banned. Never rewrite a word that names a product
    feature, label, activity, event or Task type (*Click* activity, *Modal window*, *Remote Execute*,
    *Turn off VM*); changing it makes the page disagree with the Client. See Standards precedence.
-7. **Build**: `yarn install && yarn build` (`onBrokenLinks: 'throw'` catches broken links). Confirm new
+7. **Build**: `npm ci && npm run build` (`onBrokenLinks: 'throw'` catches broken links). Confirm new
    anchors exist in the built HTML. If `chm-config.json` or `sidebars.js` changed, also run
-   `yarn build:chm` and confirm the page is in the generated `.hhc`. CI does **not** build PRs — the
-   only automated check runs on push to `main` — so the local build is the only check this work gets.
+   `npm run build:chm` and confirm the page is in the generated `.hhc`. CI doesn't build pull
+   requests. The `cve-scan` check scans the npm lock file only. The deploy build runs on a push to
+   `main`. The local build is the only build check this work gets.
 8. **Verify each item closed**, mechanically where possible. The OpCon lessons below apply in full.
 9. **Read the full diff, run the leak checks, then commit locally.** One branch per unit. Report the
    branch name and commit hash, and say plainly that nothing was pushed. Because the branch is

@@ -5,15 +5,14 @@ Docusaurus-powered documentation site for VisualCron. Also produces a CHM (Compi
 ## Prerequisites
 
 - Node.js 18+
-- Yarn (`npm install -g yarn`)
 - [HTML Help Workshop](https://web.archive.org/web/20200918004813/https://www.microsoft.com/en-us/download/details.aspx?id=21138) (Windows only, required for CHM compilation)
 
 ## Getting Started
 
 ```bash
 cd visualcron-docs
-yarn install
-yarn start
+npm ci
+npm start
 ```
 
 This launches a local Docusaurus dev server with hot reload at `http://localhost:3000`.
@@ -22,16 +21,16 @@ This launches a local Docusaurus dev server with hot reload at `http://localhost
 
 | Command | Description |
 |---|---|
-| `yarn start` | Local Docusaurus dev server |
-| `yarn build` | Production Docusaurus build |
-| `yarn build:chm` | Generate CHM source files to `chm-output/` |
+| `npm start` | Local Docusaurus dev server |
+| `npm run build` | Production Docusaurus build |
+| `npm run build:chm` | Generate CHM source files to `chm-output/` |
 
 ## CHM Build
 
 The CHM is built locally in two steps:
 
 ```
-yarn build:chm                    # 1. Generate .htm files, .hhp project, .hhc TOC, .hhk index
+npm run build:chm                 # 1. Generate .htm files, .hhp project, .hhc TOC, .hhk index
 hhc.exe chm-output/VisualCron.hhp    # 2. Compile into VisualCron.chm (returns exit code 1 on success)
 ```
 
@@ -48,4 +47,4 @@ hhc.exe chm-output/VisualCron.hhp    # 2. Compile into VisualCron.chm (returns e
 
 1. Create the Markdown file under `docs/` and add it to `sidebars.js`.
 2. Add a mapping entry in `chm-config.json` with `chmFile`, `mdFile`, `label`, and (if applicable) `helpKeywordSources`.
-3. Run `yarn build:chm` and compile with `hhc.exe` to verify the topic appears in the CHM.
+3. Run `npm run build:chm` and compile with `hhc.exe` to verify the topic appears in the CHM.
