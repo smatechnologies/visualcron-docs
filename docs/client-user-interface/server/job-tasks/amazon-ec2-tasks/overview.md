@@ -32,6 +32,11 @@ Snapshots:
 * [Create snapshot](create-snapshot)
 * [Delete snapshot](delete-snapshot)
 
+Images:
+
+* [Create image](create-image)
+* [Unregister image](unregister-image)
+
 List Tasks:
 
 * [List instance(s)](list-instance)
