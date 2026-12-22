@@ -11,7 +11,7 @@ The Slack - Send message Task posts a message to a Slack channel or user, and ca
 
 :::note
 
-This Task uses a Slack Connection; see [Connection - Slack](../../connection-slack). The Task uses the proxy set on the Connection when its _Proxy type_ is "HTTP Proxy". With "No proxy", "SOCKS4" or "SOCKS5" it connects to Slack directly. If the HTTP proxy has no address or a port that is not a number from 1 to 65535, the Task fails with an error that names the Connection and does not connect directly.
+This Task uses a Slack Connection; see [Connection - Slack](../../connection-slack). The Task uses the proxy set on the Connection when its _Proxy type_ is "HTTP Proxy". With "No proxy", "SOCKS4" or "SOCKS5" it connects to Slack directly. If the HTTP proxy has no address, has a port that is not a number from 1 to 65535, or cannot be set up, the Task fails with an error that names the Connection and does not connect directly.
 
 :::
 
