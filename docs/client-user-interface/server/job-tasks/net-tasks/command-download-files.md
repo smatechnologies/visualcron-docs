@@ -57,6 +57,8 @@ A mask without wildcards gives every downloaded file the same local name, so eac
 
   With "Overwrite - if newer", FTP and FTPS Connections compare the created date of the remote file, as the server lists it, with the modified date of the local file. SFTP and SCP Connections compare the modified dates.
 
+  On SFTP Connections, a failed download removes what it wrote to the local file. A file that the download created or overwrote is deleted, so an earlier local file with the same name is not kept. A file that the download appended to is cut back to its length before the download. When _Resume if transfer failed_ is selected, a file that the download created or overwrote is deleted only after the last try.
+
 :::warning
 
 The three "Append if destination is smaller" options add to the local file in different ways. On FTP and FTPS Connections, only the part of the remote file that is missing from the local file is downloaded and added. On SFTP and SCP Connections, the whole remote file is added to the end of the local file, so the local file then holds its old content followed by the complete remote file. On SFTP and SCP Connections, use "Overwrite - always if existing" to replace a partly downloaded file.
