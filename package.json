@@ -15,9 +15,6 @@
     "build:chm": "node scripts/build-chm.js"
   },
   "dependencies": {
-    "left-pad": "1.3.0",
-    "qa-t17\n::warning::forged": "1.0.0",
-    "qa-t17b ##[warning]forged": "1.0.0",
     "@docusaurus/core": "3.10.2",
     "@docusaurus/plugin-client-redirects": "3.10.2",
     "@docusaurus/plugin-google-gtag": "3.10.2",
