@@ -155,9 +155,9 @@ The algorithms may not match the server. See [Set the encryption settings](#set-
 
 A download fails with an error that contains "Incomplete download of", the remote path in quotes and a reason. The reason tells the cause:
 
-- "the connection closed after" a number of bytes: the connection to the SFTP server closed before the file ended. Run the Task again. If it keeps happening, check the SFTP server and the network between it and the VisualCron Server
+- "the connection closed after" a number of bytes: the connection to the SFTP server closed before the file ended. Try the download again. If it keeps happening, check the SFTP server and the network between it and the computer that downloads the file
 - "received" a number of bytes "of" a larger number of bytes: the SFTP server sent fewer bytes than the size it reports for the file. If the file on the SFTP server is complete, for example on a server that reports estimated sizes, clear *Verify downloaded size* on ***Extra settings***
-- the same text followed by "and the server did not report the size": the SFTP server did not answer when the Server asked for the file size again. Run the Task again
+- the same text followed by "and the server did not report the size": the SFTP server did not answer when VisualCron asked for the file size again. Try the download again
 
 #### Only part of a file is transferred, or an upload times out
 
