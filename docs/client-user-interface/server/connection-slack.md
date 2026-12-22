@@ -53,7 +53,7 @@ Opens the Slack authorization page in the web browser. After you allow access, t
 
 The Slack Task, the Slack Trigger, and the user and channel lists in their editors use the settings on this tab when _Proxy type_ is "HTTP Proxy". With "No proxy", "SOCKS4" or "SOCKS5" they connect to Slack directly. _Authenticate_ does not use this tab and always connects directly. For the fields, see [Proxy](global-connections#proxy).
 
-When _Use credentials_ is selected, the user name and password are sent to the proxy.
+When _Use credentials_ is selected, the _Domain_, _Username_ and _Password_ are sent to the proxy.
 
 A Slack Trigger reads the proxy when it starts. After you change the proxy, deactivate and activate the Trigger.
 
