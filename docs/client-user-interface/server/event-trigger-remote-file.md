@@ -65,6 +65,8 @@ The download settings are on the ***Remote file*** tab, ***Download*** sub tab.
 
 When checked, VisualCron downloads the file that fired the Trigger before it starts the Job, and the *Destination* settings become available. The download is part of the check, so the next check waits until it is done. If the download fails, the error is written to the log and the Job still runs; the result Variable `RemoteFile.Result.Downloaded` is then `False`. A *Deleted files* event also tries a download, which fails.
 
+The Trigger does not try a failed download again on its own. It downloads that file again only when the file changes and *Modified files (date or size)* is checked, or when its file list is reset. Have the Job check `RemoteFile.Result.Downloaded` before it uses the file.
+
 **Destination**
 
 **Credentials**
@@ -94,6 +96,8 @@ What happens when the file already exists in the destination folder:
 **Resume if transfer failed**
 
 *Resume if transfer failed. Try resuming:* when checked, a failed download is resumed up to the number of *times* you enter (1 to 10000; default 3), waiting the *second(s)* you enter between tries (1 to 10000; default 1).
+
+On FTP, FTPS and SCP Connections, when the download still fails after the last try, the local file is removed if the download created it or overwrote it. A local file that existed before and was left unchanged or only added to is kept. SCP downloads are not resumed: VisualCron waits for the set number of tries, then the download fails, and the Job starts after that wait.
 
 **Keep modified/created date**
 

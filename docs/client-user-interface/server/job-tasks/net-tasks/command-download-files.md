@@ -23,7 +23,7 @@ The list of downloaded files and the "No file(s) downloaded" error cover the who
 
 :::warning
 
-The remote file is deleted even when it was not downloaded: when an _Overwrite options_ setting skipped it, and when the download still failed after the last _Resume if transfer failed_ try. To delete only files that were downloaded, use this option only with "Overwrite - always if existing", and with _Resume if transfer failed_ cleared. On SCP Connections, the file is deleted with `rm -rf`, as described on [Command - Delete Files](command-delete-files).
+The remote file is deleted even when it was not downloaded: when an _Overwrite options_ setting skipped it, and, on SFTP Connections, when the download still failed after the last _Resume if transfer failed_ try. To delete only files that were downloaded, use this option only with "Overwrite - always if existing", and on SFTP Connections also with _Resume if transfer failed_ cleared. On SCP Connections, the file is deleted with `rm -rf`, as described on [Command - Delete Files](command-delete-files).
 
 :::
 
@@ -81,13 +81,15 @@ The three "Append if destination is smaller" options add to the local file in di
 
   How the retry works depends on the protocol:
 
-  - FTP and FTPS: the download continues from where it stopped, but only when _Download file mask_ is `*` and the file is in the current folder of the Connection; otherwise the file is not tried again and is skipped
+  - FTP and FTPS: the download continues from where it stopped, but only when _Download file mask_ is `*` and the file is in the current folder of the Connection; otherwise the file is not tried again and the download fails
   - SFTP: the whole remote file is downloaded again and added to the end of what the failed try had written
-  - SCP: the download is not tried again; VisualCron waits for the set number of tries, then skips the file
+  - SCP: the download is not tried again; VisualCron waits for the set number of tries, then the download fails
 
 :::warning
 
-With this option selected, a file that still fails after the last try is skipped without an error, and the command continues with the next file. On SCP Connections this happens to every failed file. On SFTP Connections, a file that failed partway holds the part from the failed try followed by the complete file. If _Delete source file after copy_ is also selected, the remote file is deleted. On SFTP and SCP Connections, leave this option cleared, so that a failed download fails the command. On FTP and FTPS Connections, check the Task output, which lists the downloaded files.
+On FTP, FTPS and SCP Connections, a file that still fails after the last try raises an error and the remote file is kept. Whether this error fails the Task is set on the ***On error*** tab. The local file is removed if the download created it or overwrote it. A local file that existed before and was left unchanged or only added to is kept.
+
+On SFTP Connections, a file that still fails after the last try is skipped without an error, and the command continues with the next file. A file that failed partway holds the part from the failed try followed by the complete file. If _Delete source file after copy_ is also selected, the remote file is deleted. On SFTP Connections, leave this option cleared, so that a failed download fails the command.
 
 :::
 
