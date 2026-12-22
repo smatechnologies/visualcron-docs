@@ -116,7 +116,7 @@ Many Connection types have a ***Proxy*** tab under ***Connection settings***. It
 - _Test url_: the web address that _Test_ requests through the proxy
 - _Authentication_: "Basic", "Digest", "NTLM" or "Not set". Available only with "HTTP Proxy". A new Connection has "Not set"
 - _Use credentials_: send a user name and password to the proxy. Selected on a new Connection. While it is selected, _Username_ and _Password_ are required
-- _Domain_: sent to the proxy only by Microsoft Azure Block blob Connections. The other types save it but do not send it
+- _Domain_: sent to the proxy only by Microsoft Azure Block blob Connections, and by Slack Connections when _Proxy type_ is "HTTP Proxy". The other types save it but do not send it
 - _Username_ and _Password_: the account for the proxy server
 - _Use proxy for data channel_: used only by FTP Connections, and shown when a proxy type is selected. When it is selected, which is the default, file transfers and folder listings also go through the proxy. Clear it to send them directly
 - _Test_: the Client computer requests _Test url_ through the proxy with these settings and the proxy _Username_ and _Password_, and reports "Proxy is available" when the page loads. The test runs on the Client computer, not on the Server, so it does not show whether the Server can reach the proxy
