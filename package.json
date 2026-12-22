@@ -25,6 +25,7 @@
     "clsx": "^2.0.0",
     "file-loader": "^6.2.0",
     "gray-matter": "^4.0.3",
+    "lodash": "4.17.15",
     "marked": "^17.0.5",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
