@@ -5,18 +5,6 @@ hide_title: 'true'
 
 ## Change Log
 
-### Unreleased
-
-#### Notes
-
-:memo: Server: A Slack connection with an HTTP proxy that has no address or a port that is not a number from 1 to 65535 now makes the Slack task fail and turns the Slack trigger off, with an error that names the connection (VCPCM-4800).
-
-
-#### Features
-
-:star: Client/Server: Slack Task, Trigger and User/Channel Lists Use the Connection's HTTP Proxy (VCPCM-4800)
-
-
 ### 13.5.1 [2026-11-08]
 
 #### Notes
