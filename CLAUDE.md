@@ -107,6 +107,6 @@ docusaurus.config.js     # Site configuration
 ## Running Locally
 
 ```bash
-yarn install
-yarn start
+npm ci
+npm start
 ```
