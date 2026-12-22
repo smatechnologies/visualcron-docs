@@ -122,7 +122,7 @@ The Connection keeps the scopes that the Slack app granted at the last _Authenti
 
 #### Error naming an HTTP proxy on the connection
 
-When the Connection has an HTTP proxy that cannot be used, the Slack Task fails and the Slack Trigger is deactivated. The Task reports the error, and the Trigger writes it to the log after "Trigger error:". The message has one of these forms:
+When the Connection has an HTTP proxy that cannot be used, the Slack Task fails and the Slack Trigger is deactivated. The Task reports the error, and the Trigger writes it to the log after "Trigger error:". When you click the refresh button next to a user or channel list in the Task or Trigger editor, a message box titled _Error retrieving data_ shows the error after "Error retrieving data:". The message has one of these forms:
 
 - `The HTTP proxy on connection '<name>' has no host.`
 - `The HTTP proxy on connection '<name>' has the port '<port>', which is not a number from 1 to 65535.`
