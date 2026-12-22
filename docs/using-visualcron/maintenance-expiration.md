@@ -31,13 +31,13 @@ The button is not shown for licenses that renew automatically, or for a Server i
 
 ### Refresh the expiration date
 
-The date updates when VisualCron validates the license (see [License validation](license-validation)). After you renew, the new date might not show right away. Within 30 days of the end date, and for 7 days after it, the Server picks up a renewal within about a day (see [How often the Server checks](license-validation#how-often-the-server-checks)), and Load balancing then starts again by itself.
+The date updates when VisualCron validates the license (see [License validation](license-validation)). After you renew, the new date might not show right away. From 30 days before the end date until 7 days after it, the Server picks up a renewal within about a day (see [How often the Server checks](license-validation#how-often-the-server-checks)). Load balancing then starts again by itself.
 
 To refresh the expiration date now, complete the following steps:
 
 1. In the main grid, right-click the Server row.
 2. Select *Refresh license data*.
 
-You can also select *Server* -> *Information* -> *License* -> *Refresh license data*. The Client checks the license with VisualCron at once, from this computer. The *Expiration* column then shows the new date. If Load balancing stopped because the license expired, the refresh also starts it again at once, when the Client is connected to the Server.
+You can also select *Server* -> *Information* -> *License* -> *Refresh license data*. The Client checks the license with VisualCron at once, from this computer. The *Expiration* column then shows the new date. If Load balancing stopped because the license expired, and the Client is connected to the Server, the refresh also starts Load balancing again at once.
 
 If the date is not refreshed please make sure you have associated the Maintenance code online that you purchased with the license you wanted to renew. Then select *Refresh license data* again. If the date still does not refresh, contact [support@visualcron.com](mailto:support@visualcron.com).

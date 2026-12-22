@@ -18,7 +18,7 @@ If the Server computer cannot reach the VisualCron website, the Server's check d
 
 To check at once, click *Server* -> *Information* -> *License* -> *Refresh license data*. For the expiration date that the checks update, see [Maintenance and subscription expiration](maintenance-expiration).
 
-When a Client is connected to the Server, the license it sends to the Server also makes the Server start Load balancing again after a renewal, with no restart. The Client sends it each time it connects, and with *Refresh license data*, *Update status* and offline validation. From a Client that is not connected to the Server, Load balancing starts again at the Server's next check, or the next time a Client connects.
+After a renewal, a license update from a connected Client also starts Load balancing again, with no restart. The Client sends the license to the Server each time it connects, and when you use *Refresh license data*, *Update status*, or offline validation. If the Client is not connected to the Server, Load balancing starts again at the Server's next check, or the next time a Client connects.
 
 ### How often the Server checks
 
