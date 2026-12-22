@@ -18,6 +18,25 @@ If the Server computer cannot reach the VisualCron website, the Server's check d
 
 To check at once, click *Server* -> *Information* -> *License* -> *Refresh license data*. For the expiration date that the checks update, see [Maintenance and subscription expiration](maintenance-expiration).
 
+After a renewal, a license update from a connected Client also starts Load balancing again, with no restart. The Client sends the license to the Server each time it connects, and when you use *Refresh license data*, *Update status*, or offline validation. If the Client is not connected to the Server, Load balancing starts again at the Server's next check, or the next time a Client connects.
+
+### How often the Server checks
+
+The Server checks its license online when the service starts, and then on a schedule that depends on how close the license is to its end date. The end date is the subscription end date, or the maintenance end date of a perpetual license.
+
+| Days until the end date | The Server checks |
+| --- | --- |
+| More than 90 | Every 31 days (perpetual) or every 8 days (subscription) |
+| 61 to 90 | Every 14 days, or every 8 days for a subscription |
+| 31 to 60 | Every 7 days |
+| 30 down to the end date | About once a day |
+| 1 to 7 days after the end date | About once a day |
+| 8 or more days after the end date | Every 31 days (perpetual) or every 8 days (subscription) |
+
+After you renew, the Server returns to the normal schedule on its own. A Server that is not activated does not check.
+
+Each check writes a line that starts with "ValidateLicensesOnline->Online license check" to the Server log. The line gives the result, the days until the end date, and the current wait before the next check. When the Server cannot reach VisualCron, it writes that line too, and tries again after the current wait.
+
 ### Allow access to the VisualCron website
 
 Allow the Server computer, and each computer where a Client runs, to reach [www.visualcron.com](https://www.visualcron.com) on port 443.
@@ -28,7 +47,7 @@ When the Client's check finds a problem, the *Server license problem* window ope
 
 * The activation code is in use on another Server: deactivate it on the other Server (see [Move a license](move-a-license)), or contact [VisualCron support](https://www.visualcron.com/Contact.aspx)
 * The installed version is not covered by the license: renew the maintenance or subscription with *Renew your license*, or install a version that the license covers with *Downgrade to an older version*. Until then, the Client may disconnect from the Server
-* The subscription has expired: Jobs no longer run. Renew the subscription with *Renew your license* (see [Maintenance and subscription expiration](maintenance-expiration))
+* The subscription has expired: Jobs no longer run. Renew the subscription with *Renew your license* (see [Maintenance and subscription expiration](maintenance-expiration)). From about 5 days after the end date, the Client disconnects from the Server at its next license check
 * The activation code is not found
 
 :::warning

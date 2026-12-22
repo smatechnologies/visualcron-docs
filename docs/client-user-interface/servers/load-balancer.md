@@ -7,7 +7,7 @@ hide_title: 'true'
 
 :::info Availability
 
-Load Balancing requires VisualCron **11.2.1** or later and a **Pro Subscription** license. It is not included in Pro Perpetual. If the license does not include the feature, the Broker does not start and Load balancing Flows do not run.
+Load Balancing requires VisualCron **11.2.1** or later and a **Pro Subscription** license. It is not included in Pro Perpetual. If the license does not include the feature, the Broker does not start and Load balancing Flows do not run. Load balancing also stops when the subscription expires. It starts again by itself, with no restart, once the Server gets the renewed date.
 
 :::
 
