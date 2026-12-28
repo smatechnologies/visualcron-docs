@@ -7,6 +7,8 @@ hide_title: 'true'
 
 The SharePoint file event trigger monitors a SharePoint library folder for files that are created, modified or deleted. VisualCron checks the folder at the *Polling interval* set in the *Main settings* tab (default 60 seconds) and fires the Trigger when a change is found. The Trigger can also download the file before it fires.
 
+The Trigger waits for a file to stop changing. A new file is noted on one check, and the Trigger fires for it on a later check. This also applies to a file that was removed and added again.
+
 This Trigger uses a SharePoint [Connection](../server/global-connections). The following versions are supported:
 
 * SharePoint 2010
@@ -29,7 +31,7 @@ This reloads the internal list of files when the Trigger is saved, so the files 
 
 **On error reconnect attempts**
 
-Let say the SharePoint site you watch gets disconnected for some reason, perhaps the network or server is down. The reconnect attempts value controls how many times VisualCron tries to reconnect. Default value is 60 times.
+If a check fails, for example because the SharePoint site cannot be reached, VisualCron tries again. This value is the number of retries after failed checks in a row. If the last retry also fails, the Trigger is deactivated and the error is written to the log. A successful check resets the count. Default value is 60.
 
 **On error reconnect interval (*seconds*)**
 

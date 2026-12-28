@@ -5,6 +5,13 @@ hide_title: 'true'
 
 ## Change Log
 
+### Unreleased
+
+#### Bug Fixes
+
+:white_check_mark: Client/Server: SharePoint file Trigger no longer stops the service when a file is removed and uploaded again. A Trigger whose checks keep failing is now deactivated after its reconnect attempts. (VCPCM-4878)
+
+
 ### 13.5.1 [2026-11-08]
 
 #### Notes
