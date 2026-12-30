@@ -61,7 +61,7 @@ _Authentication type_
 - "ADFS": Active Directory Federation Services, with _Username_, _Password_ and the address in _STS:_
 - **AppOnly** — App-only client credentials using an Azure AD-registered application.
   The **Username** field is the **Client Id** and the **Password** field is the
-  **Client Secret**. Requires a Tenant Id.
+  **Client Secret**. Requires a Tenant Id. It stopped working for existing tenants on April 2, 2026; see [Moving from AppOnly to Certificate](#moving-from-apponly-to-certificate)
 - "Azure AD Application (Certificate)": a Microsoft Entra ID application that signs in with a certificate. _Username_ is relabeled _App ID_. Needs a certificate and _Tenant Id_
 
 "AppOnly" and "Azure AD Application (Certificate)" work only with _Sharepoint version_ "Sharepoint Online". With "Sharepoint 2010/2013/2016" they do not sign in. With "Sharepoint Online", "Default", "Basic", "Form", "Anonymous" and "ADFS" send _Username_ and _Password_ as SharePoint Online user credentials.
@@ -128,19 +128,33 @@ Basic Authentication is disabled at the Microsoft platform level and is not conf
 
 #### AppOnly (Client credentials)
 
+:::warning
+
+AppOnly uses Microsoft's Azure Access Control Service (ACS), which Microsoft stopped for existing tenants on April 2, 2026. A Connection that stopped working since that date cannot be repaired in place. See [Moving from AppOnly to Certificate](#moving-from-apponly-to-certificate).
+
+:::
+
 ![](../../../static/img/Client%20User%20Interface/Main%20Menu/Server/Global%20Objects/Global%20-%20Connections/Sharepoint%20Online/AppOnly.png)
 
-**Username**
+_Client id_
 
 The Client Id of the Azure AD app registration.
 
-**Password**
+_Client secret_
 
 The Client Secret of the Azure AD app registration.
 
 **Tenant Id**
 
 The Azure AD Tenant ID (GUID) for your Microsoft 365 organization.
+
+##### Moving from AppOnly to Certificate
+
+An AppOnly client ID and secret cannot be used with "Certificate". To move a Connection, complete the following steps:
+
+1. [Create a certificate](#create-the-certificate).
+2. In Microsoft Entra, create an app registration for VisualCron in _App registrations_.
+3. Follow [Set up the application and the Connection](#set-up-the-application-and-the-connection) with that registration. In step 12, open the Connection that uses AppOnly, so the Tasks and Triggers that use it keep working with it.
 
 #### Certificate
 
@@ -246,6 +260,14 @@ SharePoint **Application** permissions:
 Click **Grant admin consent** to apply the permissions.
 
 ### Troubleshooting and Sources
+
+**Sign-in with AppOnly failed**
+
+A Task, a Trigger, _Test_ or Connection Explorer reports a failed AppOnly sign-in to SharePoint Online with this message, followed by the original error text:
+
+`Sign-in with AppOnly failed. AppOnly uses Microsoft's Azure Access Control Service (ACS), which Microsoft stopped for existing tenants on April 2, 2026. If this connection has stopped working since that date, it cannot be repaired in place: create a Microsoft Entra ID app registration with a certificate, then edit this connection and select Certificate as the Authentication type. The original error was: <original error>`
+
+If the Connection has stopped working since April 2, 2026, follow [Moving from AppOnly to Certificate](#moving-from-apponly-to-certificate). Otherwise read the original error text, for example for a wrong address in _Address_.
 
 More information about AppOnly and Certificates can be found [here](https://docs.microsoft.com/en-us/sharepoint/dev/solution-guidance/security-apponly-azuread)(with PowerShell script sample for generating a certificate).
 
